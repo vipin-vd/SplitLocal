@@ -25,7 +25,11 @@ class CustomNumberPad extends StatelessWidget {
             .surfaceContainerHighest
             .withAlpha(245),
         boxShadow: const [
-          BoxShadow(color: Colors.black12, blurRadius: 4, offset: Offset(0, -2)),
+          BoxShadow(
+            color: Colors.black12,
+            blurRadius: 4,
+            offset: Offset(0, -2),
+          ),
         ],
       ),
       child: Column(
@@ -37,8 +41,11 @@ class CustomNumberPad extends StatelessWidget {
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                _buildActionButton(Icons.add, () => onKeyPressed('+'),
-                    isPrimary: true,),
+                _buildActionButton(
+                  Icons.add,
+                  () => onKeyPressed('+'),
+                  isPrimary: true,
+                ),
                 _buildKey('.'),
                 _buildKey('0'),
                 _buildActionButton(Icons.backspace_outlined, onDelete),
@@ -63,59 +70,74 @@ class CustomNumberPad extends StatelessWidget {
     return Expanded(
       child: Padding(
         padding: const EdgeInsets.all(4.0),
-        child: Builder(builder: (context) {
-          return FilledButton.tonal(
-            style: FilledButton.styleFrom(
-              backgroundColor: Theme.of(context).colorScheme.surface,
-              foregroundColor: Theme.of(context).colorScheme.onSurface,
-              shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(8),),
-              padding: EdgeInsets.zero,
-              elevation: 1,
-            ),
-            onPressed: () => onKeyPressed(label),
-            child: Text(
-              label,
-              style:
-                  const TextStyle(fontSize: 26, fontWeight: FontWeight.normal),
-            ),
-          );
-        },),
+        child: Builder(
+          builder: (context) {
+            return FilledButton.tonal(
+              style: FilledButton.styleFrom(
+                backgroundColor: Theme.of(context).colorScheme.surface,
+                foregroundColor: Theme.of(context).colorScheme.onSurface,
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(8),
+                ),
+                padding: EdgeInsets.zero,
+                elevation: 1,
+              ),
+              onPressed: () => onKeyPressed(label),
+              child: Text(
+                label,
+                style: const TextStyle(
+                  fontSize: 26,
+                  fontWeight: FontWeight.normal,
+                ),
+              ),
+            );
+          },
+        ),
       ),
     );
   }
 
-  Widget _buildActionButton(IconData icon, VoidCallback onPressed,
-      {bool isPrimary = false,}) {
+  Widget _buildActionButton(
+    IconData icon,
+    VoidCallback onPressed, {
+    bool isPrimary = false,
+  }) {
     return Expanded(
       child: Padding(
         padding: const EdgeInsets.all(4.0),
-        child: Builder(builder: (context) {
-          if (isPrimary) {
-            return FilledButton(
+        child: Builder(
+          builder: (context) {
+            if (isPrimary) {
+              return FilledButton(
+                style: FilledButton.styleFrom(
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(8),
+                  ),
+                  padding: EdgeInsets.zero,
+                  elevation: 1,
+                ),
+                onPressed: onPressed,
+                child: Icon(icon, size: 28),
+              );
+            }
+            return FilledButton.tonal(
               style: FilledButton.styleFrom(
                 shape: RoundedRectangleBorder(
-                    borderRadius: BorderRadius.circular(8),),
+                  borderRadius: BorderRadius.circular(8),
+                ),
                 padding: EdgeInsets.zero,
+                backgroundColor: Theme.of(context).colorScheme.surfaceContainer,
                 elevation: 1,
               ),
               onPressed: onPressed,
-              child: Icon(icon, size: 28),
+              child: Icon(
+                icon,
+                size: 26,
+                color: Theme.of(context).colorScheme.onSurface,
+              ),
             );
-          }
-          return FilledButton.tonal(
-            style: FilledButton.styleFrom(
-              shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(8),),
-              padding: EdgeInsets.zero,
-              backgroundColor: Theme.of(context).colorScheme.surfaceContainer,
-              elevation: 1,
-            ),
-            onPressed: onPressed,
-            child: Icon(icon,
-                size: 26, color: Theme.of(context).colorScheme.onSurface,),
-          );
-        },),
+          },
+        ),
       ),
     );
   }

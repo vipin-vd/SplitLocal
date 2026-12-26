@@ -111,14 +111,14 @@ abstract class _$AddExpenseForm extends $Notifier<AddExpenseFormState> {
   );
   @$mustCallSuper
   @override
-  void runBuild() {
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<AddExpenseFormState, AddExpenseFormState>;
     final element = ref.element as $ClassProviderElement<
         AnyNotifier<AddExpenseFormState, AddExpenseFormState>,
         AddExpenseFormState,
         Object?,
         Object?>;
-    element.handleCreate(
+    return element.handleCreate(
         ref,
         () => build(
               _$args.$1,

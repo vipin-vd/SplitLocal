@@ -60,7 +60,7 @@ final class FriendGroupProvider
   }
 }
 
-String _$friendGroupHash() => r'714ed74da5de7d2fb3c7397d790bf7ef646c43bc';
+String _$friendGroupHash() => r'39b82051c1a64978ba7d2d92b84d8bfd28de24d1';
 
 final class FriendGroupFamily extends $Family
     with $FunctionalFamilyOverride<FutureOr<Group>, String> {

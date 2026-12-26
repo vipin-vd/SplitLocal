@@ -13,15 +13,29 @@ class UserAdapter extends TypeAdapter<User> {
   @override
   User read(BinaryReader reader) {
     final numOfFields = reader.readByte();
-    final fields = <int, dynamic>{
-      for (int i = 0; i < numOfFields; i++) reader.readByte(): reader.read(),
-    };
+    dynamic field0, field1, field2, field3, field4;
+    for (var i = 0; i < numOfFields; i++) {
+      switch (reader.readByte()) {
+        case 0:
+          field0 = reader.read();
+        case 1:
+          field1 = reader.read();
+        case 2:
+          field2 = reader.read();
+        case 3:
+          field3 = reader.read();
+        case 4:
+          field4 = reader.read();
+        default:
+          reader.read();
+      }
+    }
     return User(
-      id: fields[0] as String,
-      name: fields[1] as String,
-      phoneNumber: fields[2] as String?,
-      isDeviceOwner: fields[3] == null ? false : fields[3] as bool,
-      createdAt: fields[4] as DateTime,
+      id: field0 as String,
+      name: field1 as String,
+      phoneNumber: field2 as String?,
+      isDeviceOwner: field3 == null ? false : field3 as bool,
+      createdAt: field4 as DateTime,
     );
   }
 

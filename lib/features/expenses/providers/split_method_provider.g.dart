@@ -125,14 +125,14 @@ abstract class _$SplitMethod extends $Notifier<SplitMethodState> {
   );
   @$mustCallSuper
   @override
-  void runBuild() {
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<SplitMethodState, SplitMethodState>;
     final element = ref.element as $ClassProviderElement<
         AnyNotifier<SplitMethodState, SplitMethodState>,
         SplitMethodState,
         Object?,
         Object?>;
-    element.handleCreate(
+    return element.handleCreate(
         ref,
         () => build(
               _$args.$1,

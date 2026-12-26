@@ -47,11 +47,11 @@ abstract class _$PreferredCurrency extends $Notifier<String> {
   String build();
   @$mustCallSuper
   @override
-  void runBuild() {
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<String, String>;
     final element = ref.element as $ClassProviderElement<
         AnyNotifier<String, String>, String, Object?, Object?>;
-    element.handleCreate(ref, build);
+    return element.handleCreate(ref, build);
   }
 }
 
@@ -93,11 +93,11 @@ abstract class _$DashboardCurrency extends $Notifier<String> {
   String build();
   @$mustCallSuper
   @override
-  void runBuild() {
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<String, String>;
     final element = ref.element as $ClassProviderElement<
         AnyNotifier<String, String>, String, Object?, Object?>;
-    element.handleCreate(ref, build);
+    return element.handleCreate(ref, build);
   }
 }
 
@@ -145,4 +145,4 @@ final class UsedCurrenciesProvider
   }
 }
 
-String _$usedCurrenciesHash() => r'71572fbe3b7915d83a65f93adff611d7b1175b88';
+String _$usedCurrenciesHash() => r'3de9df621ceae5dd3832bc004dfe6173820f36bb';

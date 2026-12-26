@@ -48,11 +48,11 @@ abstract class _$ShowSimplifiedDebts extends $Notifier<bool> {
   bool build();
   @$mustCallSuper
   @override
-  void runBuild() {
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<bool, bool>;
     final element = ref.element as $ClassProviderElement<
         AnyNotifier<bool, bool>, bool, Object?, Object?>;
-    element.handleCreate(ref, build);
+    return element.handleCreate(ref, build);
   }
 }
 
@@ -98,4 +98,4 @@ final class GroupDetailScreenLogicProvider extends $FunctionalProvider<
 }
 
 String _$groupDetailScreenLogicHash() =>
-    r'cae91cb3224e49fda784fdd21cfcbe8e4edecb0a';
+    r'fca96ebc003045c816ee4ee474a8b593f2ac990a';

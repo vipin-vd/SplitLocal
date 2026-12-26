@@ -113,9 +113,10 @@ class _AddExpenseScreenState extends ConsumerState<AddExpenseScreen> {
           ValueListenableBuilder<bool>(
             valueListenable: _isKeyboardVisible,
             builder: (context, isVisible, child) {
-              if (isVisible)
+              if (isVisible) {
                 return const SizedBox
                     .shrink(); // Hide the native button when custom keyboard is up
+              }
               return child!;
             },
             child: Container(
@@ -490,7 +491,11 @@ class _SaveButton extends StatelessWidget {
       bottom: !isKeyboardVisible,
       child: Padding(
         padding: EdgeInsets.only(
-            left: 16, right: 16, bottom: isKeyboardVisible ? 8 : 16, top: 8),
+          left: 16,
+          right: 16,
+          bottom: isKeyboardVisible ? 8 : 16,
+          top: 8,
+        ),
         child: ElevatedButton(
           onPressed: formState.isSaving
               ? null

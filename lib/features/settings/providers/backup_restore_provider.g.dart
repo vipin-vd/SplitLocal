@@ -47,13 +47,13 @@ abstract class _$BackupRestore extends $Notifier<BackupRestoreState> {
   BackupRestoreState build();
   @$mustCallSuper
   @override
-  void runBuild() {
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<BackupRestoreState, BackupRestoreState>;
     final element = ref.element as $ClassProviderElement<
         AnyNotifier<BackupRestoreState, BackupRestoreState>,
         BackupRestoreState,
         Object?,
         Object?>;
-    element.handleCreate(ref, build);
+    return element.handleCreate(ref, build);
   }
 }

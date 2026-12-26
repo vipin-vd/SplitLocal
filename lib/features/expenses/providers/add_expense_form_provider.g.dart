@@ -62,7 +62,7 @@ final class AddExpenseFormProvider
   }
 }
 
-String _$addExpenseFormHash() => r'4741b9a1c94c56fb4026a3da8b6a170bffae7bf6';
+String _$addExpenseFormHash() => r'ba77370c23a719665654a71b37af91bb85adf704';
 
 final class AddExpenseFormFamily extends $Family
     with
@@ -111,14 +111,14 @@ abstract class _$AddExpenseForm extends $Notifier<AddExpenseFormState> {
   );
   @$mustCallSuper
   @override
-  void runBuild() {
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<AddExpenseFormState, AddExpenseFormState>;
     final element = ref.element as $ClassProviderElement<
         AnyNotifier<AddExpenseFormState, AddExpenseFormState>,
         AddExpenseFormState,
         Object?,
         Object?>;
-    element.handleCreate(
+    return element.handleCreate(
         ref,
         () => build(
               _$args.$1,

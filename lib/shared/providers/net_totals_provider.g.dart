@@ -57,7 +57,7 @@ final class AllNetBalancesProvider extends $FunctionalProvider<
   }
 }
 
-String _$allNetBalancesHash() => r'ef2d332bb2ef223b355c501fd1615ce2f0fe305b';
+String _$allNetBalancesHash() => r'b16968a33c880d9b809ccb88d6c15de4242263d6';
 
 /// Total amount the user is owed globally (sum of positive balances)
 
@@ -103,7 +103,7 @@ final class TotalOwedToUserGlobalProvider
 }
 
 String _$totalOwedToUserGlobalHash() =>
-    r'b5ba6964124c2e42ba12ca1c90dbe802e0b7f410';
+    r'73856ddefb0e763c02c2b25056354b8cb1c9bb2d';
 
 /// Total amount the user owes globally (sum of negative balances, returned positive)
 
@@ -149,7 +149,7 @@ final class TotalUserOwesGlobalProvider
 }
 
 String _$totalUserOwesGlobalHash() =>
-    r'5712febd82c097f7608969e4039b0717cb71b7ce';
+    r'23e63f8c359e7a249855cc6eb61abd1d74d22eed';
 
 /// Net global balance (positive => others owe user, negative => user owes)
 
@@ -194,4 +194,4 @@ final class NetBalanceGlobalProvider
   }
 }
 
-String _$netBalanceGlobalHash() => r'71a3ac16c8ea50eb28f8524b024560da71244712';
+String _$netBalanceGlobalHash() => r'a981e032acdc1ae8a2200c0b1b8448718be9b5eb';

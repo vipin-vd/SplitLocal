@@ -179,7 +179,10 @@ class _AppBarSearchState<T extends SearchFilterNotifier>
               SizeTransition(
                 sizeFactor: _animation,
                 axis: Axis.horizontal,
-                axisAlignment: 1.0, // Expand from right to left
+                alignment: const AlignmentDirectional(
+                  1.0,
+                  -1.0,
+                ), // Expand from right to left
                 child: Row(
                   children: [
                     Expanded(

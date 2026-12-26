@@ -45,12 +45,17 @@ class _CalculatorAmountFieldState extends State<CalculatorAmountField>
     _liveResult = widget.controller.text;
 
     _animController = AnimationController(
-        vsync: this, duration: const Duration(milliseconds: 250));
-    _slideAnimation = Tween<Offset>(begin: const Offset(0, 1), end: Offset.zero)
-        .animate(CurvedAnimation(
-            parent: _animController,
-            curve: Curves.easeOutCubic,
-            reverseCurve: Curves.easeInCubic));
+      vsync: this,
+      duration: const Duration(milliseconds: 250),
+    );
+    _slideAnimation =
+        Tween<Offset>(begin: const Offset(0, 1), end: Offset.zero).animate(
+      CurvedAnimation(
+        parent: _animController,
+        curve: Curves.easeOutCubic,
+        reverseCurve: Curves.easeInCubic,
+      ),
+    );
 
     // Listen to focus changes to trigger UI updates for InputDecorator and keyboard overlay
     _focusNode.addListener(() {

@@ -47,13 +47,13 @@ abstract class _$SettleUpForm extends $Notifier<SettleUpState> {
   SettleUpState build();
   @$mustCallSuper
   @override
-  void runBuild() {
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<SettleUpState, SettleUpState>;
     final element = ref.element as $ClassProviderElement<
         AnyNotifier<SettleUpState, SettleUpState>,
         SettleUpState,
         Object?,
         Object?>;
-    element.handleCreate(ref, build);
+    return element.handleCreate(ref, build);
   }
 }

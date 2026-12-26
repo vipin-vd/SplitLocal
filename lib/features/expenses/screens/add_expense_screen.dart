@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../models/transaction.dart';
 import '../models/expense_category.dart';
+import '../models/split_mode.dart';
 import '../providers/add_expense_form_provider.dart';
 import '../../groups/providers/groups_provider.dart';
 import '../../groups/providers/users_provider.dart';
@@ -113,9 +114,10 @@ class _AddExpenseScreenState extends ConsumerState<AddExpenseScreen> {
           ValueListenableBuilder<bool>(
             valueListenable: _isKeyboardVisible,
             builder: (context, isVisible, child) {
-              if (isVisible)
+              if (isVisible) {
                 return const SizedBox
                     .shrink(); // Hide the native button when custom keyboard is up
+              }
               return child!;
             },
             child: Container(
@@ -292,7 +294,12 @@ class _PaidByAndSplitSection extends ConsumerWidget {
 
     final members = users.where((u) => group.memberIds.contains(u.id)).toList();
 
-    final splitsToPass = Map<String, double>.from(formState.splits);
+    final sourceSplits = (formState.splitMode == SplitMode.percent ||
+                formState.splitMode == SplitMode.shares) &&
+            formState.splitInputs.isNotEmpty
+        ? formState.splitInputs
+        : formState.splits;
+    final splitsToPass = Map<String, double>.from(sourceSplits);
     for (final member in members) {
       splitsToPass.putIfAbsent(member.id, () => 0.0);
     }
@@ -312,7 +319,11 @@ class _PaidByAndSplitSection extends ConsumerWidget {
     );
 
     if (result != null) {
-      formNotifier.setSplitsAndMode(result['mode'], result['splits']);
+      formNotifier.setSplitsAndMode(
+        result['mode'],
+        result['splits'],
+        splitInputs: result['splitInputs'],
+      );
     }
   }
 
@@ -490,7 +501,11 @@ class _SaveButton extends StatelessWidget {
       bottom: !isKeyboardVisible,
       child: Padding(
         padding: EdgeInsets.only(
-            left: 16, right: 16, bottom: isKeyboardVisible ? 8 : 16, top: 8),
+          left: 16,
+          right: 16,
+          bottom: isKeyboardVisible ? 8 : 16,
+          top: 8,
+        ),
         child: ElevatedButton(
           onPressed: formState.isSaving
               ? null

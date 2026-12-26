@@ -67,7 +67,7 @@ final class FriendBalanceProvider
   }
 }
 
-String _$friendBalanceHash() => r'4e206764c560ab7483e753e96ceff9c665ccf5ce';
+String _$friendBalanceHash() => r'5c3f174dbcfe86acf2e20f03a51e136a50a62619';
 
 final class FriendBalanceFamily extends $Family
     with $FunctionalFamilyOverride<double, String> {
@@ -161,7 +161,7 @@ final class FriendBalanceByCurrencyProvider extends $FunctionalProvider<
 }
 
 String _$friendBalanceByCurrencyHash() =>
-    r'27cd530de675dced4b88370b20365f3baf72f783';
+    r'5e568d94d0c63f412bd57f79097ea6bb12814916';
 
 /// Returns friend balance grouped by currency code.
 /// Positive values mean friend owes you, negative means you owe them.
@@ -235,17 +235,17 @@ final class AllFriendBalancesProvider extends $FunctionalProvider<
   }
 }
 
-String _$allFriendBalancesHash() => r'd99e37b03ec6e0f916c32fe06f22c01d08a66e84';
+String _$allFriendBalancesHash() => r'31b7064a8013f75bc78efa8bccc070f96ef5b1ab';
 
 /// Provides a map of all friend balances grouped by currency
-/// Map<FriendId, Map<CurrencyCode, Balance>>
+/// `Map<FriendId, Map<CurrencyCode, Balance>>`
 
 @ProviderFor(allFriendBalancesByCurrency)
 final allFriendBalancesByCurrencyProvider =
     AllFriendBalancesByCurrencyProvider._();
 
 /// Provides a map of all friend balances grouped by currency
-/// Map<FriendId, Map<CurrencyCode, Balance>>
+/// `Map<FriendId, Map<CurrencyCode, Balance>>`
 
 final class AllFriendBalancesByCurrencyProvider extends $FunctionalProvider<
         Map<String, Map<String, double>>,
@@ -253,7 +253,7 @@ final class AllFriendBalancesByCurrencyProvider extends $FunctionalProvider<
         Map<String, Map<String, double>>>
     with $Provider<Map<String, Map<String, double>>> {
   /// Provides a map of all friend balances grouped by currency
-  /// Map<FriendId, Map<CurrencyCode, Balance>>
+  /// `Map<FriendId, Map<CurrencyCode, Balance>>`
   AllFriendBalancesByCurrencyProvider._()
       : super(
           from: null,
@@ -290,7 +290,7 @@ final class AllFriendBalancesByCurrencyProvider extends $FunctionalProvider<
 }
 
 String _$allFriendBalancesByCurrencyHash() =>
-    r'4b8e7bd3f7e5a1a20c45be547e33aed113a2b2c1';
+    r'61eddaa7b162d4a03ae01bb3ba1ca3bd40837989';
 
 /// Provides list of friend IDs with zero balances (settled up or new friends)
 
@@ -337,7 +337,7 @@ final class ZeroBalanceFriendIdsProvider
 }
 
 String _$zeroBalanceFriendIdsHash() =>
-    r'0c964f75270de06890889cece27bfe8ea33299d7';
+    r'98bcf69941f340870c91d563f43a02d351465f7c';
 
 /// Total amount the user is owed by all friends (sum of positive balances)
 
@@ -382,7 +382,7 @@ final class TotalOwedToUserProvider
   }
 }
 
-String _$totalOwedToUserHash() => r'8591f5a69d1c6797d151797230721f76ccae4ec0';
+String _$totalOwedToUserHash() => r'fb58a738b4c337c488f45147f49858bb44245774';
 
 /// Total amount the user owes to all friends (sum of negative balances, returned positive)
 
@@ -427,7 +427,7 @@ final class TotalUserOwesProvider
   }
 }
 
-String _$totalUserOwesHash() => r'f8a651526bba514e48811445a69a861e317fc974';
+String _$totalUserOwesHash() => r'4c47f6422754595838fe78e259e3be434cdaea1e';
 
 /// Net balance across all friends (positive => friends owe user, negative => user owes)
 
@@ -472,4 +472,4 @@ final class NetFriendBalanceProvider
   }
 }
 
-String _$netFriendBalanceHash() => r'73570694a92e829959cdb9d67dd02e1404b16e5f';
+String _$netFriendBalanceHash() => r'a7c1e90088860657c11035ae1be72a07a246bf62';

@@ -124,11 +124,11 @@ abstract class _$PaidBy extends $Notifier<PaidByState> {
   );
   @$mustCallSuper
   @override
-  void runBuild() {
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<PaidByState, PaidByState>;
     final element = ref.element as $ClassProviderElement<
         AnyNotifier<PaidByState, PaidByState>, PaidByState, Object?, Object?>;
-    element.handleCreate(
+    return element.handleCreate(
         ref,
         () => build(
               _$args.$1,

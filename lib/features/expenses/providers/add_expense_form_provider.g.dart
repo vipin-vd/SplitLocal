@@ -62,7 +62,7 @@ final class AddExpenseFormProvider
   }
 }
 
-String _$addExpenseFormHash() => r'4741b9a1c94c56fb4026a3da8b6a170bffae7bf6';
+String _$addExpenseFormHash() => r'ba77370c23a719665654a71b37af91bb85adf704';
 
 final class AddExpenseFormFamily extends $Family
     with

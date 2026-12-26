@@ -59,6 +59,7 @@ class SplitMethod extends _$SplitMethod {
 
     final selectedMembers =
         splits.entries.where((e) => e.value > 0).map((e) => e.key).toSet();
+    final hasAnyPositive = splits.values.any((v) => v > 0);
     final controllers = <String, TextEditingController>{};
 
     for (final member in members) {
@@ -66,20 +67,24 @@ class SplitMethod extends _$SplitMethod {
       final val = splits[member.id] ?? 0.0;
 
       if (initialMode == SplitMode.shares) {
-        // If coming with 0 (default), set to 1. Else use value as int.
-        // Actually AddExpense passes 0 maps by default to start.
-        // But if user saved and came back, it might be > 0.
-        // User said: "shares just keep 1 share each in begining"
-        if (val == 0) {
+        // Default every member to 1 share only when no shares have been set yet.
+        // If shares already exist (e.g. reopening after Done), preserve 0 values.
+        if (!hasAnyPositive) {
           initialText = '1';
           splits[member.id] = 1.0;
         } else {
-          initialText = val.toStringAsFixed(0);
+          initialText = val == val.roundToDouble()
+              ? val.toStringAsFixed(0)
+              : val.toStringAsFixed(2);
         }
       } else if (initialMode == SplitMode.percent) {
         // "keep only placeholder instead of prepopulating"
         // If 0, show empty.
-        initialText = val == 0 ? '' : val.toStringAsFixed(0);
+        initialText = val == 0
+            ? ''
+            : (val == val.roundToDouble()
+                ? val.toStringAsFixed(0)
+                : val.toStringAsFixed(2));
       } else if (initialMode == SplitMode.unequal) {
         initialText = val == 0 ? '' : val.toStringAsFixed(2);
       } else {
@@ -209,7 +214,11 @@ class SplitMethod extends _$SplitMethod {
 
   Map<String, dynamic>? onSave() {
     if (!_validateSplits()) return null;
-    return {'mode': state.splitMode, 'splits': state.calculatedAmounts};
+    return {
+      'mode': state.splitMode,
+      'splits': Map<String, double>.from(state.calculatedAmounts),
+      'splitInputs': Map<String, double>.from(state.splits),
+    };
   }
 
   bool _validateSplits() {

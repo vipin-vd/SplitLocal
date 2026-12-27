@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:79a92402f80fcfe70fd0e6c1e0dc16798ec4c3a1fa774343583c26e7a5fe4122",
+  "claims": [
+    {
+      "id": "claim_127c8020596741ffa4640c8e0ec91127",
+      "statement": "User, Group, and Transaction are Hive-persisted JSON-serializable entities; their stable Hive type IDs are 0, 1, and 4 respectively.",
+      "evidence": [
+        {
+          "resource": "repo://lib/features/expenses/models/transaction.dart#L9-L11",
+          "version": "repo-lines-v1:sha256:72ab4d9f61daeead8e1d27011d856503e88ce9617cf9d7515fc2db11493ce5b7:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTIxODViZWRlYzRkNDQwZGYyNzUwNWQ1ODk4MGM5ZGNjNzY1YzQzNGFmYjI1ODlmYTQ0MGNjZjA2NjRiNjQ3OSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDdiZDY5NGMxN2JlYzgxNmQ1ZDg3NTZhOWI2NTA1YzEwNzk2YjIwNDY2OWE2Nzg3MjkwMTVmNWJkYmIzZDg4YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzIwOGU2YzNiZjFjZDQxNWMzZTA5ZmJiODQyYmMzOWRjODQ2MjYxOWQzNzk4OGFhNjc3N2NlYWUzMjExMzk3MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2MwNmQwMDcwNDM1MWUyNWNlMTU2Y2U3MjQzYTlhMWQ3ZTFlYmIxNjg2ZjlmOTBiYjZjMmRiNjIxMTMwNjZlOSJ9"
+        },
+        {
+          "resource": "repo://lib/features/groups/models/group.dart#L6-L8",
+          "version": "repo-lines-v1:sha256:48f22fa0e40c13ed1da01d515130edbc2ac36a6adc4c9048eb54d762376d474c:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmU0NWFmMzkzZjNhMDg4MDFiMTU0YzAwYTUyYTNhOWI3ZTZjMThiN2Y1OTRlYjhlMzBkNGYzYWRkMGYxNzg1MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzYyMWRkNjkwZDhmMzE4NmNjNjBmMTRjZjU4Njc5YzQ3MmU0YzE3MjNmMzEzYWRkNzY0N2YxNzJmMmI1NjY0NyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTY1NWE0YjYyMjI1NWFjYTlkZjUzOWZkZDAzMzhmMjUzMWRiOWY4MWU1ZDZiODJlNDIzOTdhYWYyZDM5ZGU4ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2MwNmQwMDcwNDM1MWUyNWNlMTU2Y2U3MjQzYTlhMWQ3ZTFlYmIxNjg2ZjlmOTBiYjZjMmRiNjIxMTMwNjZlOSJ9"
+        },
+        {
+          "resource": "repo://lib/features/groups/models/user.dart#L6-L8",
+          "version": "repo-lines-v1:sha256:20bd84ce6b44c52ace9e4da5aeb1e3d0d14839c9fd9880f8dc42ebb9791c58ca:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmJiNDcyMDcwZmY3YzM4ODQyYzNkOGZlZjM1MGU0MzY3YWFhZWM0ZDU4ZjE2NGUyNDAwNTYzYTEwMzNjZjA0YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDA0ODAyNDZhNzdjNGRhMzc4MDdmMzc2M2Q1ZjM5MzMyM2M2ZWQ4OWRiODhiYThhOTkyNDIzMTViMzQyMmVkMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmQ3OTcwNDQxYWUxZjM0YjQ5YTI3OWM5ZGYzMjJiZWQxZDQwYmExOTViNzk1NTVkYjY0YjU2MmFkZDMxYWZiYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2MwNmQwMDcwNDM1MWUyNWNlMTU2Y2U3MjQzYTlhMWQ3ZTFlYmIxNjg2ZjlmOTBiYjZjMmRiNjIxMTMwNjZlOSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_3c415b5dc65644d79e6924bb7e33ee1a",
+      "statement": "A Group stores member user IDs, creator identity, a currency code defaulting to INR, and an isFriendGroup marker.",
+      "evidence": [
+        {
+          "resource": "repo://lib/features/groups/models/group.dart#L15-L47",
+          "version": "repo-lines-v1:sha256:df898a237fc41f55118e73818af47691f8ec9b1b7ff9e54cd6ca9189cc9f2de4:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ5ZmRlZGViMjU0OTgyMDQ4ZGJmNmRmMzA3MGFkNDFlZGQ3ZWUyMWFlMTRlNjg5NTk1NmQ1YzA2MGI1OGMyNTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNhYTBiOTJmODI2OTNiNGRiNWM0ODI3OGYyMjg2MjRmNTFkNTUzNDY1ODM5YWYzOWU2MzExOTlkOTExMTlhNzciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjlhNzBjNzczZTZiZWRhMTJkOWY4NDljMmRlNjAxZTA3NWEwZDExNjA2OTQzM2IwNzY1NDY4NDc5ZGY5NTQ4NWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY3ODEyZjcyMTg4MGU2YThlNWM2YzA0ZjE1OWRjZTk5ZTA3ZGJmMjNjMzQyMjNmMmYxNTcyYzExZWIxZTVkZTAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_303dfa12c0bd4ef785cb1b3bf96ba068",
+      "statement": "A Transaction uses payer and split maps keyed by user ID, allowing multiple expense payers and recording the amounts owed by participants; it also supports an optional transaction-level currency.",
+      "evidence": [
+        {
+          "resource": "repo://lib/features/expenses/models/transaction.dart#L21-L37",
+          "version": "repo-lines-v1:sha256:ecdf2b620359b129c8c606864cc313b3994860c99664b124e5a2f7b0cd7e0d1c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFkOWMyMTg2NDI2ZDRjZjRiOWNhZTMyMTk0ODQ1ZjU4YjA5NTQ5OGEzODgzZjZkMWYxYTdmNjRhZmJmMWNmMTgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk4ZjkwODFmMDUyMmNhNDdkYWU0ZWMwMmUzY2VkZDhjYmQ2OTc3ODgwMjY5ZmZmMzA2NDllODFmYzQzMzJlYzQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA0ZThjNDdhOTU1ZWYzMjBhMTA4YWJhMjU0MTRhNjcyNTczZDFkZDZkM2EyZTU0Zjg5MWFjMmRlOGEzZWUyMTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg1Y2U3NTgwMjlkOWQyYjk4MDczOWY3NjY5ZDM0NzE1ZGM0MjQxNDAxNjI1NDQxMThmMDQyMWQ1MDM0ZGQ1N2IifQ"
+        },
+        {
+          "resource": "repo://lib/features/expenses/models/transaction.dart#L63-L83",
+          "version": "repo-lines-v1:sha256:bad402c23be6890a4dd941d5727e06a4ec829f19345ac0aa91a71558736e78a8:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZmMWNiZDY2OTRiMmJhOGFjZDkwNjgzMzI0YzM1M2JhNGQ1OWIyZmEzNzlhMmQ4N2E4Yjc3MmI2MDhjZTEzZDciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNhM2U0NmY5NDI3NmI2ZjZmNGVkMWYwMmFmNzhiZWY2YTJlZTFjNDM5ZGQ1NTg0Yjk3Mzk0ODMxMzIxNGQyYjciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ1ZGIxOTY1YmRhMGE4N2EyYTUxM2Q1ZDM2OTdjNmU5MTZjMDQ4NTIxN2UzMTFmN2ZhMmRmZjZlMjEzYzFiM2IiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjkxNGFmNTYzZTVlMDJhZWE5N2YxOGYxMmMzYjAxODFmNDFiYzk4YTcyMDQwYzI2ZjY1YTRkMjFjMGNiYjhkYzYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_65f3e55f617e4b9e917925940631cefa",
+      "statement": "LocalStorageService owns typed Hive access for the core entities and deletes a group's transactions when deleting that group; group transaction reads are sorted newest-first.",
+      "evidence": [
+        {
+          "resource": "repo://lib/services/storage/local_storage_service.dart#L6-L21",
+          "version": "repo-lines-v1:sha256:d522639eb01ae9d15193aa7483722dadfa29af0b586baabd0d19bb1bfe4d0347:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVmNmI5YjIyNDM4M2JhZjBkMzI3OTNhOWZlZTNiYWZiMjMxZGE4ZDI3YWFmYTk0MGEzZWEzOWYzYWU1MGQ0MTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdiY2ExY2E2MzhiOTE2MGM0ZWE3NTRmOWQ1YmYyYjk4N2VkMGE1YTU5OGNhYjM3NjQ5OWIyZGVlNjM1ZmUzNTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgxMjBkMmVjNzM5NDk5MjRmN2VjYWQ4N2RlZjE3MDFhYzg3MmFjNTlhNWZhMTkyMDdjMmRiMmJkM2NkN2NjODQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjMwYzRkYzc0MzMyMzkzMzg0NjhmMWIzYTU4ODkyYzc0ZTkzMGE2MzY1NDAwMmM2ZGJlNDRmZjMzODI3Y2NjYjAifQ"
+        },
+        {
+          "resource": "repo://lib/services/storage/local_storage_service.dart#L89-L133",
+          "version": "repo-lines-v1:sha256:248ab2b99b10d8bc01e409b95d1b234ea58ae0f20de441c53f5f527026276a4f:eyJzZWxlY3RlZExpbmVDb3VudCI6NDUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg2NmRhNDhhMTY3OGRlMTIwZGE2YzIwMzQwMjI3YzgwNmU2YmZjM2YzY2Q1NjE3ZDk4NjlmMjZmY2QyZjc5MzYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRlMmFlYmI3ZDEzNDYzMTIxNjM0NDg5ZTA4MjczN2QyOTAyZmExZmYyOGIyYmI0YjIzNjEwMzc0OWRjN2M0ZWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdhNzMxMGU5NTJiZTM0MmFmNzRiNTg1ODRiNzUzZTQxYzhlMzFiMTMzZTcwM2Q3NWUwZTk1NWQ1ZmM4ZDBiMGUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_20733e3c90de4837a5762704194b067a",
+      "statement": "The backup payload contains version, export timestamp, users, groups, and transactions; replace-mode import requires those three collections and clears the corresponding boxes before restoring them, while merge mode preserves existing data.",
+      "evidence": [
+        {
+          "resource": "repo://lib/services/storage/local_storage_service.dart#L153-L208",
+          "version": "repo-lines-v1:sha256:d9295382aa295f2a07caa345f8e74903751c0d2aa0b14acab4f9be3f5be7bead:eyJzZWxlY3RlZExpbmVDb3VudCI6NTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ3OTJhYjU1MWM0OGRhNzBkMjAzODQ1YjRkMjc3ZmYzZjU0NjBhNGRlZDg4YjFhOWM0NDc0MTA0NWRmMGExNTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUwODNiYTNlMGFjYTRhYTgyZmE4MDA5YWNkYmNmZGU3YTU5ZjFmZDExYmU4NTIxYTZkMmU4MTU3MDI1YjY0ZjMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJiYmVlODEyYjYyZGIzZjk2YzIzNDcyYzI2YzQ2MTk3Zjc1YzYyMjYyMDdiMTNlNzY1MzQ5NTlhZTA4YWUzZWEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_432a4d1edfcc49c1afb0c6bc36bdbd28",
+      "statement": "Application startup initializes Hive, registers six model adapters, opens the users, groups, transactions, settings, friends, and hidden_friends boxes, and only then starts the ProviderScope-wrapped app.",
+      "evidence": [
+        {
+          "resource": "repo://lib/main.dart#L12-L36",
+          "version": "repo-lines-v1:sha256:ac9e8101c055acf4ceae0e6200db2d1088a1cebef91b36b4bf5a073e72dca530:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM1MmI0OGU3NGIyZjZmODQyYmI5ZDdlOGU3Y2E5MzEyMWQ0YzZkZTdiYjk2MDBmN2I3NDRkMjZmMWE3NGM4OTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNmMzlkMjFmNGY3YjI4YjRjMDAyYjAxMTcxMzc3Y2M2NTgwMDI4OWRlNjdlNmNiNTA3ZDYzZjA3YjUwNDU1ODciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY2MDRmMGQ1ZDQ5Y2VkYWNhZWE2NTBhMzFiYmVjOTg2MGVkNTg1Y2JjMTBmYzgyZjU4OWYwOTBjYWQ0YTEzOGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVhNmQxNTgwYmU0ZmFhMGUwMDRmZTY2MDVkOWY2NDZjNjg5ZmY5YjgwN2UzMmE2YTZlNGExZWRlZTUzNGE2ODcifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-27T06:38:53.572Z"
+  }
+}

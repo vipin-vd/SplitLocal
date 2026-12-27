@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:a7ed7e111cd57e67cdad4297970f6683ab2b63488977ef6e86cd5be133accd41",
+  "claims": [
+    {
+      "id": "claim_afbd8c99946744c491df53fbcb3dc23d",
+      "statement": "SplitLocal is a local-only Flutter expense-sharing app using Riverpod for state/dependency wiring and Hive CE for local persistence.",
+      "evidence": [
+        {
+          "resource": "repo://ARCHITECTURE.md#L3-L13",
+          "version": "repo-lines-v1:sha256:f9eafac88cd6afa1b6c7a6e7848d8ef9fdfe5dcd1ca510aa7ecb7e6bbdb83e1c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMxMzNiYjY0ZDViYjk4NzRlYmY5N2NiZDZiYWM2Mjc0OTU2ZGUyNzNmZDE4Y2Y2OTdmZjBlMDcwMjhkOTI2OTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ3YzA2YzU2MWQ1YzMyNzM0MzY4NTI2OGE0NmIzMzkxZjM5OThlZWU4OTBkMmJlNTFmMGQyMWNjNGE1M2FlNmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjoyLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ2ODJkZThhNDMwZTIxYjNjY2U1MGIwNjEzMThmMDBmNGY0NDRkMmMyZDQ3Y2QxMGFiY2ZlYzkzNjExMmEyODIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVhNWJhZTFlNGU3ZjlkOGYwZThmNmMwY2FiMWY5YzVlNGEyY2E5OTllNzBhMjVhNDUxN2EzOGJlYzc3YmZkZmEifQ"
+        },
+        {
+          "resource": "repo://README.md#L1-L20",
+          "version": "repo-lines-v1:sha256:afc0200dbd3a4669990da9b5012f2345e9da837291ff5fefe71404634e19e797:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEwZjY3Mzk2NmMyMDFjYzQ2NzRlZThhZjU0NzQ3NjA3ODFkZGFiOTNhNDg4NmE4M2YyNDFlODEwNmUyOGMwZDMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNkYWNmYTMwNmYxOWEzYzJmYTc2OGI2MWI1ZjE3NGQ5OTBiOGMyZTk0YmMzMTdjM2E3ODNkMThlOTdhNzg4OTciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZkMjQzMGQ2N2U2M2QyYzdlYTVkY2M4YjQyZWEzM2U1M2FiNDA3MmIwZDhmYjkzMDIyNjNjYjk3NjFmMjQzMjIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d061245612af48cd9deb45aa716900b0",
+      "statement": "The documented first-run sequence is flutter pub get, build_runner generation with delete-conflicting-outputs, and flutter run.",
+      "evidence": [
+        {
+          "resource": "repo://GETTING_STARTED.md#L38-L51",
+          "version": "repo-lines-v1:sha256:1769482a4a4f24dcedfc362a12fc3529a1d02b8d612862ecab7ea1f69616683e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQxNzE0MDY5MzM4ZmYzNWJmMjNiNDY2M2YyMjM4MmMyNTQ2ZjI5YjQzZjU0ZDkzNmQwMDU1YmEzODdiNzY1YmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ3YzA2YzU2MWQ1YzMyNzM0MzY4NTI2OGE0NmIzMzkxZjM5OThlZWU4OTBkMmJlNTFmMGQyMWNjNGE1M2FlNmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAwMWYyZWMxNzU5M2MxMDU0ZWI0NjM2N2Q4NDUzZWYyNGExNzNjZTk2YjcxMTdkOTFmOWE2OGQ0NGZlZjhiMDEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVjYTk4YjdlZjViZjZjMDc4NDRhOTViMDJmNTNiYzA2ZDMzZWQzZTY2MGYxMGM0OTQ3MWYxNWE3NGE0ZWY4YjYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3838133ec5f64f22a0a6d4f0cae77305",
+      "statement": "Runtime startup initializes Hive and opens local boxes before SplitLocalApp routes between onboarding and HomeScreen.",
+      "evidence": [
+        {
+          "resource": "repo://lib/app.dart#L9-L40",
+          "version": "repo-lines-v1:sha256:98c98f646055a0609e03e274bd91053712ebb19812ac029ac2917e150bc04e0a:eyJzZWxlY3RlZExpbmVDb3VudCI6MzIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFjMDUyYzYxNjBmNjM4MmIyNjhiZjRiMmI0MTJiNDUyYzUzYTQyNmY1NjQxNzgwYTI5YWE1MjA3NTQwZmRlNDciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg0ZTQyMDhjZDZmZmI4YzRhMzU0N2IyZjU0YWRhMTk5NzhjM2YzNjVlNzhmOTUwMmVmNTE0NWNkZDJhYTg1NDMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZjMjRkODYwYTU4Y2VhNTdiMzk2Y2YwNTQ0NzA4NGJiMjZlYzNiNTNkMjc5NTk2NzJmNzNjZDRkMGNkMGFiZmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRmNzM5YTA2YzFjYmIxMjQ0ZTMzNjNkMzhiY2Y5ZmE1MGNlODRmZWQzOTljMjE5M2EzYzdmMDhkNTk5MThiMmEifQ"
+        },
+        {
+          "resource": "repo://lib/main.dart#L12-L36",
+          "version": "repo-lines-v1:sha256:ac9e8101c055acf4ceae0e6200db2d1088a1cebef91b36b4bf5a073e72dca530:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM1MmI0OGU3NGIyZjZmODQyYmI5ZDdlOGU3Y2E5MzEyMWQ0YzZkZTdiYjk2MDBmN2I3NDRkMjZmMWE3NGM4OTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNmMzlkMjFmNGY3YjI4YjRjMDAyYjAxMTcxMzc3Y2M2NTgwMDI4OWRlNjdlNmNiNTA3ZDYzZjA3YjUwNDU1ODciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY2MDRmMGQ1ZDQ5Y2VkYWNhZWE2NTBhMzFiYmVjOTg2MGVkNTg1Y2JjMTBmYzgyZjU4OWYwOTBjYWQ0YTEzOGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVhNmQxNTgwYmU0ZmFhMGUwMDRmZTY2MDVkOWY2NDZjNjg5ZmY5YjgwN2UzMmE2YTZlNGExZWRlZTUzNGE2ODcifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-27T06:38:53.572Z"
+  }
+}

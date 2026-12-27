@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:d46ecf1e19fa59e33896b06e027669a8395faca743deaec3d3929534e00249ba",
+  "claims": [
+    {
+      "id": "claim_085a97e8537d4eaea461fd30164146cc",
+      "statement": "ContactsService requests read permission before contact access; denied permission returns null for picking and an empty list for searches and full-list reads.",
+      "evidence": [
+        {
+          "resource": "repo://lib/services/contacts_service.dart#L13-L19",
+          "version": "repo-lines-v1:sha256:44f0b3d83eeb7a042509290c8a77d84e3fd170d7a513e938d9179db00ce75ec8:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmIxNzRkMzc5MzgyZTA5Y2Q2ZWFlYWQ3NTQzODgzZjlmMTczZDJhMmZmOWI2OTM0ZDE5ODA4YWYwODNkNTc0YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDg5M2Y0MGUzNzgxZWI4OTZjODJkMDQ2YTA4MDY3YTExZTM1Y2RmMmYxZGZhZjI2ZmVhOTBiOGRiNjY3NjQxMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGJjMjI0Nzc3MDZiOTlkZGViZTk4OGQ3ZWI2NTg2ZDA0MGUzMjU1YzhkNzE1ZmNhOTAzNzkzOTFjMTMxNjEwZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTExZTdhYTZkOTNmNDVlMzJhZTU5Y2QzM2M5YTg1NGUxNjlmODUzOWM4YTAwZTRmNTEwNTgzZWZjMGM2ZjE5MCJ9"
+        },
+        {
+          "resource": "repo://lib/services/contacts_service.dart#L3-L9",
+          "version": "repo-lines-v1:sha256:50caefeb47694b63d80a256296ada90a15da8ecc2c66a738eb3def3f2c59a429:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTNkODU3MGEyNzBlZDAwYzQ2ZjhhZDE4M2UzOWVmOWY3OTliNDkzNWU3NzBmOWY4NjMyYTU5NDllZmE5YmU5NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjdlNTc4OGQ1ZDlkNzNkMjRhODFkYmMwYTVhNzRiZmE4MmM5YzNiM2FmOTllNTJhZjc5NmU5MGI0NjhhOGEzZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDZiNmUwNzM1YzQ1YTRjMzhlZDQwNjFlZTk3OWUxNjI3NDQ3MTQ1ZDM1YWQwYzY0ZTQ1ZGYwNDdlZDY1MWZhZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGJjMjI0Nzc3MDZiOTlkZGViZTk4OGQ3ZWI2NTg2ZDA0MGUzMjU1YzhkNzE1ZmNhOTAzNzkzOTFjMTMxNjEwZiJ9"
+        },
+        {
+          "resource": "repo://lib/services/contacts_service.dart#L44-L72",
+          "version": "repo-lines-v1:sha256:097b5d887ad691af769067bca41ad746214d7fda98d842d4e4afeea3f7332f89:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM5MWFmODhlMTBmMjVlNDU0ZjU0ZTQ0MGI1M2FhMzEzODEwMGZjOGQxZGVjOTA4OWI0Y2ViY2ZlY2UzYjJmZDciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJlZWVmZGQ1MTEzZDk5MDU2ZjFlMTlkZTFiN2Q1YmVkZTZlMGEzMDFmOWU4ZjdiZTRlYWQzZjhmOGRhODY2YzgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_827f8b5c5da84d01a5b4b721c76c2d9f",
+      "statement": "WhatsApp sharing strips non-digits from phone numbers, URL-encodes the message, launches a wa.me URL externally, and throws when no launch target is available.",
+      "evidence": [
+        {
+          "resource": "repo://lib/services/whatsapp_service.dart#L10-L25",
+          "version": "repo-lines-v1:sha256:8a05885878d11b1a397519405c6deead3dbba66e62f4f0382b7b93dd334383b4:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM1MWRiNDMzYzFkZTgxNTE2MjcyYmQ3NDA5NjcyNjI3NzMwZTEyNmFjMzFiMjFmNjMwMTJkNjUxYTdjZTRiYWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNiMGJmYTQ0NWFkNDZkMWE0MjA1NzViNmZjZTY4YTJlZjQxYjgzZmI2MmNiNTBjMDhlY2E4MDdiMDM5NDg5OTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImExZTkyOWVhMTMwNWM5OWQwMTliM2M5ZjE5YWI2Y2IyN2EyOTBiMjNiMjc4YWY1NDQ2ODlmMzlkN2VlZDY4YTgifQ"
+        },
+        {
+          "resource": "repo://lib/services/whatsapp_service.dart#L193-L205",
+          "version": "repo-lines-v1:sha256:a5a907dce597be57ebfbbf5083aa5adf5c906fccc3efad2fcef82aef928ab441:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMwOGY3MDkxMzAwZjk3NTI5ZGRjZjQ5NTk4MzZlZjEwNWFjMTliZWJhYTdlZDRhN2EwZmEwMDJmOWExMGE1MjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZmNmEyYTQ0ZTYzMjIyYWJjM2Y0ZjE5Njc4M2RiZmFhYWM3ZWZkMDA1YzkyOGE2ZWRmZTYwMjdmYWUxNDNiM2IiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d8725d2e382347c7bd64b0b89b76cbb1",
+      "statement": "Balance reminders require a phone number and the service generates balance, group summary, and simplified debt messages from domain data.",
+      "evidence": [
+        {
+          "resource": "repo://lib/services/whatsapp_service.dart#L27-L74",
+          "version": "repo-lines-v1:sha256:9a9ee354a873b31a24d302c8fb1796358352840b60bfaa89684554d07945c452:eyJzZWxlY3RlZExpbmVDb3VudCI6NDgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM2NjE0NDE0MDg2YTQ0ZDc4YjgzMWVkY2NlZGE3ODQ1ZGU5NjY3OTljNWJkZjBiNzFkNDNhNWJmMjYxNGIwMWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM0M2Q4YTAyNmZiOTRkMjEzOTczZmVjNGNiNjJhYmNkMDMwY2E1MzczMThmYjJiN2RmZTkwNDg2Y2I5NDZiNDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjkzYWViZDI0NTNlN2Q4ZDIzNmM2ZWZiZmYwYjBkZmQ4NDNhNWVlMzIwNzZmN2JhNGRkMWJlNmQ5NjY2MmRlMjcifQ"
+        },
+        {
+          "resource": "repo://lib/services/whatsapp_service.dart#L76-L190",
+          "version": "repo-lines-v1:sha256:ed45190741670238bd76b9ba4783eb747de59868fcda36d60e32d2e9f1838b0d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTE1LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIxMDUyYjA3OTUyMGMwNTI3ZDUwYTVkNjdlYWIzZDRlMzllYjE1NTUyNzQ5NTA0YTVmYWM3MjY1YmQzZmNiYzUyIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI4ZmQxZWY4MzhhZjUzY2NmOWFlOGUxNTIyMjUzNThiNzY2YTczOGI3NzkwZWI2ZGFhOGI2ZDM2ZDgwNjE3ZDVlIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiIxZGIzZTdjZDBjM2E2MjMwNDc2NjgxNjFkMTA0ZTk5ZDg2MjA5Y2EzZTc3NTRhMjViMTE5YTQ5MDc4NzgwNDI2IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJhMGIwMTI3YzYyZWRlMTg3ZTUzMDVhMTE0NGZlNzZlZmQxOGJmMjVmMjI3Y2QxYmEzYjVmYmM4M2I1ZDBhMDdhIn0"
+        }
+      ]
+    },
+    {
+      "id": "claim_4901574c04ca4cd6a109a7e8373af106",
+      "statement": "The Android and iOS applications declare contact access permissions for device contact selection.",
+      "evidence": [
+        {
+          "resource": "repo://android/app/src/main/AndroidManifest.xml#L1-L3",
+          "version": "repo-lines-v1:sha256:06d3f04c0a8bf17794bffc07728ad23903e31bcd9a0c1e79cfadf602dd30c70b:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZmI1N2FiNmVhMjVjNTliZjBmZDc0MzgxYmMxNGE1ZDAwY2Q0NDQxYjQ1ZjFkOWUwNmI3YzNhZDk0ZTliMWRjNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTEwODgzZDNiZDlkNTNkZGM0ZGMxMWNjNjliMmEwZGYxOTUxYzgwMDkzZWViNWQ5MWVmYTI4NWUyM2QxNWNiMCJ9"
+        },
+        {
+          "resource": "repo://ios/Runner/Info.plist#L27-L30",
+          "version": "repo-lines-v1:sha256:e09974a058bdc4e02183284eeba7250c336d657fbe87becf4866bcd9691e3a32:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGY2YWE2YWIzZDYwNDJmNzY1MzA3ZjQyOGVkYzM5ZDFhNjM0YjBlZGNmMmQxMWQ2ZmE2Zjc0ZjA3ZGU0ZjgxYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOWYxNzliODI3YmRmYWIxZDEwZTM2Njc0MTZhNDBlMDQxM2FjNDQzNTYzY2VlNDdjZmY2YjQyNmZkNWIwNDZiOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjU3ZjRjNzBmYzk4YzhjMjRiN2EzMTI0YTk2ZmYwMzUwYjU4MjQzMzNjMjhjOTM5NTgxODQ4ZDc0OTkzOTc1YiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDYzZmJhMmRmYzE4NjJiOTk4OTIxYjNjMTMwNzEwODYzZWNkMTczOTE4MTgyYjRjN2E1MTZhZWE3NmFjZjgxOCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-27T06:38:53.572Z"
+  }
+}

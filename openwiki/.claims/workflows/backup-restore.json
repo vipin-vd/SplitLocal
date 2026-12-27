@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:36aa4f626bb1396ca5cbd29005fa698b1bd3404c389aa82781611518392b319b",
+  "claims": [
+    {
+      "id": "claim_1d7fc423baa04e659af72b62a95241ac",
+      "statement": "File export serializes the storage snapshot, optionally filters it to one group, writes a timestamped JSON file in a temporary directory, and shares the file through SharePlus.",
+      "evidence": [
+        {
+          "resource": "repo://lib/services/export_import_service.dart#L14-L55",
+          "version": "repo-lines-v1:sha256:c00296ddd69afed5b1002509de2c1f7237d6f07ea8032d74e0e0c8c01700c7e1:eyJzZWxlY3RlZExpbmVDb3VudCI6NDIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRkY2NmN2QyMGI3OTg0Y2QzOWM2MmJjNjM1ZmZmZGY3M2E1N2Y1NGU5ZjE3N2U2N2FkYzA5MzU4MjAzMWMxOWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNmMjJmOTAyNWIxYmRiMzQ3YzgzMThhODVmNzVjZjZmZWRhMjhjNTVlMzBiNWY0Njc4NDI3MzRlMGU4YmJjNWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNmMWIyMjJmODU2ZGI5NmEyMTI3MGVmZGM2YmY4N2FlMzhmZWEyMzYzNDJiNzFjN2M4M2I1ZDg0OTYxNDFiYmYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e0ad318d231349aabf3bcd405d505b94",
+      "statement": "Import validates version, users, groups, and transactions fields before writing; replace mode restores through LocalStorageService, while merge mode skips records whose IDs already exist.",
+      "evidence": [
+        {
+          "resource": "repo://lib/services/export_import_service.dart#L135-L189",
+          "version": "repo-lines-v1:sha256:36dd25ac0a55900fa8e51c07f0f0487d9727b59c9e72160ab08ab1360faa8532:eyJzZWxlY3RlZExpbmVDb3VudCI6NTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmMTY4ZGYyNmIzMzQ1NDhlOTIxMjUzYzIzZTlkM2I2YzZjYWJjYzUyNDVhOWZlMDAzYTYyMDYzZWQ5N2ZhYTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJlZWVmZGQ1MTEzZDk5MDU2ZjFlMTlkZTFiN2Q1YmVkZTZlMGEzMDFmOWU4ZjdiZTRlYWQzZjhmOGRhODY2YzgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA5MmRhZTRkZmVkZTNiYzk4NzdlMTY3OTJjY2E2NzFjMmVhYWJhOTBhMzJhNjBlM2Y1ODVjZGUyYmJhYWE0ZjYifQ"
+        },
+        {
+          "resource": "repo://lib/services/export_import_service.dart#L57-L96",
+          "version": "repo-lines-v1:sha256:8f60fc9a43d6382340c34f5730532ac235e8b0d596a9daf0f08aed73f426fa92:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFlNTIzYTM0ODFhZDNjZTFhYTdlODk3YTFjOTg4NDg5NWNmN2YwZjRjZDgyMGUwZWQ1OTFkNThlNGY3ZDI4M2IiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk3ZDg2MzJlNTRlOTI5OGFiYjk1ODcyN2UyZDUxNDA4YWJhZjEzNjYwMzUzNzkxMDE0MGFiZjY1YjMwYWI2MTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZiODYwYWI1MmQzOTQzMTEwMGQ4ODkyZjNlZGI2NWVmOTM2M2JlMWE3MjJkYzVlNWZhYmJkM2MyMzE2NTA0YjEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e629bd6cbc3545e3ba01d980991142ca",
+      "statement": "BackupRestore exposes processing and success/error state, and successful file or text imports invalidate users, groups, and transactions providers.",
+      "evidence": [
+        {
+          "resource": "repo://lib/features/settings/providers/backup_restore_provider.dart#L42-L145",
+          "version": "repo-lines-v1:sha256:55e4a60b2d3e6ba5c3a317bcc82ea4a5eaca72e88af1a0a20ca500f5e85a1ee8:eyJzZWxlY3RlZExpbmVDb3VudCI6MTA0LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIwZTJhYzRlZjljN2YyMTI5YzRkNDZhMzIzNmYyZWM1YTAzNWZkN2QxNTdiZDg5NjFmN2RhOGVhYzlhZTU5ZmMzIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIzNDFlNzI5YzYxMzUwOGIzNmI4ZGFlZTQ1OTBkNjExNDBkMTE1MTkzYTcyMjBlMzRlNmUwZDhmNDk3MGUxN2ZlIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJmYjU4MGU5NjRmODNhNDczZjQzZDQ0Mzg0NjI5NDlkNjhiNTYwMGZkYTc4N2YxNjM3NDVkMDBkZTg5Y2JmMzZhIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MiwiZm9sbG93aW5nQ29udGV4dEhhc2giOiJkZjczOWEwNmMxY2JiMTI0NGUzMzYzZDM4YmNmOWZhNTBjZTg0ZmVkMzk5YzIxOTNhM2M3ZjA4ZDU5OTE4YjJhIn0"
+        }
+      ]
+    },
+    {
+      "id": "claim_ef4f70e8c34b4a688459ae2f9ac891cc",
+      "statement": "The backup screen explicitly offers merge and replace choices and warns that replace import overwrites existing data.",
+      "evidence": [
+        {
+          "resource": "repo://lib/features/settings/screens/backup_restore_screen.dart#L176-L195",
+          "version": "repo-lines-v1:sha256:8868bd00014759c94a0009761fee922030a1f6db77f4563f3895c46d52289b6b:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcwZWJiNTc1ZTg1NWY2MWYyZThiYWRiY2M3NzdjZmMwOWU5MTJkNmMxNTkxMDI2NDMxMTQ5ZmM4ZGZjOGExMGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg0ZTQyMDhjZDZmZmI4YzRhMzU0N2IyZjU0YWRhMTk5NzhjM2YzNjVlNzhmOTUwMmVmNTE0NWNkZDJhYTg1NDMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZiNTgwZTk2NGY4M2E0NzNmNDNkNDQzODQ2Mjk0OWQ2OGI1NjAwZmRhNzg3ZjE2Mzc0NWQwMGRlODljYmYzNmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRmNzM5YTA2YzFjYmIxMjQ0ZTMzNjNkMzhiY2Y5ZmE1MGNlODRmZWQzOTljMjE5M2EzYzdmMDhkNTk5MThiMmEifQ"
+        },
+        {
+          "resource": "repo://lib/features/settings/screens/backup_restore_screen.dart#L90-L151",
+          "version": "repo-lines-v1:sha256:09200c8d26fcf710070983f21f70fa428c614be617770eea94cbb73835f73755:eyJzZWxlY3RlZExpbmVDb3VudCI6NjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNiNjU3NTY5YmNiNDU2ZWM2OGM5ZTg4MGViNTAyOWU4MTgyMjllYWU0ZWQyNmExOTE2Yzc1ODY5MjI2OGU1NjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg0ZTQyMDhjZDZmZmI4YzRhMzU0N2IyZjU0YWRhMTk5NzhjM2YzNjVlNzhmOTUwMmVmNTE0NWNkZDJhYTg1NDMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZiNTgwZTk2NGY4M2E0NzNmNDNkNDQzODQ2Mjk0OWQ2OGI1NjAwZmRhNzg3ZjE2Mzc0NWQwMGRlODljYmYzNmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZiNTgwZTk2NGY4M2E0NzNmNDNkNDQzODQ2Mjk0OWQ2OGI1NjAwZmRhNzg3ZjE2Mzc0NWQwMGRlODljYmYzNmEifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-27T06:38:53.572Z"
+  }
+}

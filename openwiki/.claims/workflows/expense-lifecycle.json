@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:80e285e7f851a962df5c2f478d3778599139f7a9d83880b65acaead946a89eb4",
+  "claims": [
+    {
+      "id": "claim_4f32f2307b6d44eeb5d842f2589c8acb",
+      "statement": "AddExpenseForm selects account default currency for friend groups and group currency for regular groups, and initializes new expenses with the device owner as payer.",
+      "evidence": [
+        {
+          "resource": "repo://lib/features/expenses/providers/add_expense_form_provider.dart#L97-L166",
+          "version": "repo-lines-v1:sha256:5f8d4bbeee3e1cf33d85352bfc1351163017195a024e255c688a8eb8babac4cc:eyJzZWxlY3RlZExpbmVDb3VudCI6NzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBlMmFjNGVmOWM3ZjIxMjljNGQ0NmEzMjM2ZjJlYzVhMDM1ZmQ3ZDE1N2JkODk2MWY3ZGE4ZWFjOWFlNTlmYzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg0ZTQyMDhjZDZmZmI4YzRhMzU0N2IyZjU0YWRhMTk5NzhjM2YzNjVlNzhmOTUwMmVmNTE0NWNkZDJhYTg1NDMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZiNTgwZTk2NGY4M2E0NzNmNDNkNDQzODQ2Mjk0OWQ2OGI1NjAwZmRhNzg3ZjE2Mzc0NWQwMGRlODljYmYzNmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFiNTcxZWQzYzczMzZhMTNjY2MxMDdjYmNhZWY1YjJmZTc3MjE4MzQyOThkNjIyZmE3ODNjODM0Yjk5ZDA1OGYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_4865a443d30142eba61f5e2119cfd9bb",
+      "statement": "The paid-by provider supports single and multiple payers and rejects a multiple-payer save when payer amounts do not total the expense within 0.01.",
+      "evidence": [
+        {
+          "resource": "repo://lib/features/expenses/providers/paid_by_provider.dart#L40-L119",
+          "version": "repo-lines-v1:sha256:b6a4623ee89e7cda75da35d18db4b7684c4ff305147c83e0e7d37206c1485bed:eyJzZWxlY3RlZExpbmVDb3VudCI6ODAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBlMmFjNGVmOWM3ZjIxMjljNGQ0NmEzMjM2ZjJlYzVhMDM1ZmQ3ZDE1N2JkODk2MWY3ZGE4ZWFjOWFlNTlmYzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZiNTgwZTk2NGY4M2E0NzNmNDNkNDQzODQ2Mjk0OWQ2OGI1NjAwZmRhNzg3ZjE2Mzc0NWQwMGRlODljYmYzNmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_1ca53cf674d44a8087b8c5207fc0935a",
+      "statement": "SplitMethod sanitizes unknown members, calculates equal/unequal/percent/share amounts, and validates equal selection, unequal totals, 100-percent totals, or positive shares as appropriate.",
+      "evidence": [
+        {
+          "resource": "repo://lib/features/expenses/providers/split_method_provider.dart#L46-L239",
+          "version": "repo-lines-v1:sha256:cfcf15d89cd1a209980cb0675d52b76610acd5b00723f202cfad45244f28e8a3:eyJzZWxlY3RlZExpbmVDb3VudCI6MTk0LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIwZTJhYzRlZjljN2YyMTI5YzRkNDZhMzIzNmYyZWM1YTAzNWZkN2QxNTdiZDg5NjFmN2RhOGVhYzlhZTU5ZmMzIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIyN2U1Nzg4ZDVkOWQ3M2QyNGE4MWRiYzBhNWE3NGJmYTgyYzljM2IzYWY5OWU1MmFmNzk2ZTkwYjQ2OGE4YTNkIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJmYjU4MGU5NjRmODNhNDczZjQzZDQ0Mzg0NjI5NDlkNjhiNTYwMGZkYTc4N2YxNjM3NDVkMDBkZTg5Y2JmMzZhIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MSwiZm9sbG93aW5nQ29udGV4dEhhc2giOiI0MTJjYTM0NWNjZjc1YmY5YzA4MDZiY2U2OTViZThkZTgwOGI3OTk4NDI1MWE3YTU0ZDIwMmNmNjEwMWRkNDUxIn0"
+        }
+      ]
+    },
+    {
+      "id": "claim_e67c66e01dc74be6bc86d81292751ec3",
+      "statement": "Saving an expense validates payer and split totals, removes zero-valued splits, constructs an expense Transaction with selected currency and metadata, and adds or updates it through transactionsProvider.",
+      "evidence": [
+        {
+          "resource": "repo://lib/features/expenses/providers/add_expense_form_provider.dart#L273-L357",
+          "version": "repo-lines-v1:sha256:704303a1e9d91edb2eddc0689ac6f9a30d9a7e07536b7b327aacca28a7604533:eyJzZWxlY3RlZExpbmVDb3VudCI6ODUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNjMzQ4NjEyZjNjNmIzOWEwOGJkZmM5ZTZlMmFmNzhhOGRjMDI1ODU1MGU2OGI1NjI2OGZlZmJjNDA5NzAzNWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk3ZDg2MzJlNTRlOTI5OGFiYjk1ODcyN2UyZDUxNDA4YWJhZjEzNjYwMzUzNzkxMDE0MGFiZjY1YjMwYWI2MTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU3MzhiZWEwZjhjMTJhY2VmNWQzYmQ4MmMzMDQ3NzUwMGNkMDRlODBhZGZkZTcwMTIzMDEzMzYwYTJlM2VjMTkifQ"
+        },
+        {
+          "resource": "repo://lib/features/expenses/providers/transactions_provider.dart#L9-L33",
+          "version": "repo-lines-v1:sha256:01284c02531bfd7e66fa5c2e4f39d3e9bad9febf654291b7934e7db5c903b70d:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBlMmFjNGVmOWM3ZjIxMjljNGQ0NmEzMjM2ZjJlYzVhMDM1ZmQ3ZDE1N2JkODk2MWY3ZGE4ZWFjOWFlNTlmYzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhmOGFlNzIxNTAzMzBiZDQ5MDI2ZjVkZDQzMmZmZDZjZGQxM2ZlOTFkZTRiZGU0YzFmZDVkNzAwODljZWVlNzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIzYjVhMmMyNGM5YjJmMmRmMDg4Yjc0N2QyZDJmNDRlMTU4YzJlZTE4NDRmNGMzYmI2OWMzM2Y3ODkzY2E0ZDcifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-27T06:38:53.572Z"
+  }
+}

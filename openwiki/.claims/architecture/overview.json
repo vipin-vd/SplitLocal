@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:20054676f6415a532395ed3f94f1733d051a684ecc193e48982f09e1b724f41b",
+  "claims": [
+    {
+      "id": "claim_c29376aa99164c318fb49e749ed4d758",
+      "statement": "SplitLocal uses a feature-first architecture in which presentation widgets consume Riverpod state, providers and services coordinate business logic, and LocalStorageService encapsulates Hive persistence.",
+      "evidence": [
+        {
+          "resource": "repo://ARCHITECTURE.md#L6-L39",
+          "version": "repo-lines-v1:sha256:c7ba8525f5e6f5c125e9337bee95b40b6581d52f18b5b15db414971f1d4958ff:eyJzZWxlY3RlZExpbmVDb3VudCI6MzQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNiM2Y1N2U4Y2JkNGRiZjBiN2M1OWQwNzI1YjQ0NDg1YzliNWRmNzRkY2ViZWVjNTYwYzQ2ZjNmOGI0NWVlMzYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjllZGY0NmJlOGE4YmNhNDkxN2Y1MmViNTM4MGViYjNkMzZlNzBkYTRkMjY3MDQzNjdmMGZhMTY3YTBmNGFlOTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJkZDZmNDZiNTI5YWRhMWYwZmRhMzVjNTYwNzA0OTFjMzAxMjg4ODQyMTViZjk3NDc1MTQ1MWU1MmM0YmQyM2QiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVmYTJmN2ZlZWIwNTg2ZGJjNTRkZDMxYjZmYTFkYmEyNDVlNDViZDdiZDFlNTc0NDc0MDQ3ZDAxODA1ZDBkZDEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a4deb866efbc46ab8dd03d1bc7c4f1cf",
+      "statement": "Shared Riverpod providers construct local storage, debt, contacts, WhatsApp, and export/import services, wiring dependent services through provider reads.",
+      "evidence": [
+        {
+          "resource": "repo://lib/shared/providers/services_provider.dart#L10-L35",
+          "version": "repo-lines-v1:sha256:15fc1b3e8fcac2bca18e3b2d2865e61071c76d8b0adcb3eb2c91cc24ed608132:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBlMmFjNGVmOWM3ZjIxMjljNGQ0NmEzMjM2ZjJlYzVhMDM1ZmQ3ZDE1N2JkODk2MWY3ZGE4ZWFjOWFlNTlmYzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdlNzM0Mjc2ZmIxM2FlOTE2NTM0MzFlMzMxODMyNTA2YTNhNjA3Y2UyMjFhM2U5MTBlMjU2NWZjOGUwOTBlMDUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_5c6a29570e3c4cafba4f1d6582ea4229",
+      "statement": "Groups and transactions providers persist changes through LocalStorageService and invalidate themselves after writes, while family providers derive group transactions and balances.",
+      "evidence": [
+        {
+          "resource": "repo://lib/features/expenses/providers/transactions_provider.dart#L36-L88",
+          "version": "repo-lines-v1:sha256:a84cb01f625d7e153ae62817aa3c3966a1617f9214bf1157a2c0e28b9a2dce4d:eyJzZWxlY3RlZExpbmVDb3VudCI6NTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBlMmFjNGVmOWM3ZjIxMjljNGQ0NmEzMjM2ZjJlYzVhMDM1ZmQ3ZDE1N2JkODk2MWY3ZGE4ZWFjOWFlNTlmYzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZiNTgwZTk2NGY4M2E0NzNmNDNkNDQzODQ2Mjk0OWQ2OGI1NjAwZmRhNzg3ZjE2Mzc0NWQwMGRlODljYmYzNmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUyY2U2YmFjN2NmNDliYmMwNzUwYjg4YmM3ZmE1ZTQ4ZjkyYTc3MjRmYWQxMmQ0NTAwOWFkNjc2MGY2NWM1MTQifQ"
+        },
+        {
+          "resource": "repo://lib/features/expenses/providers/transactions_provider.dart#L9-L33",
+          "version": "repo-lines-v1:sha256:01284c02531bfd7e66fa5c2e4f39d3e9bad9febf654291b7934e7db5c903b70d:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBlMmFjNGVmOWM3ZjIxMjljNGQ0NmEzMjM2ZjJlYzVhMDM1ZmQ3ZDE1N2JkODk2MWY3ZGE4ZWFjOWFlNTlmYzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhmOGFlNzIxNTAzMzBiZDQ5MDI2ZjVkZDQzMmZmZDZjZGQxM2ZlOTFkZTRiZGU0YzFmZDVkNzAwODljZWVlNzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIzYjVhMmMyNGM5YjJmMmRmMDg4Yjc0N2QyZDJmNDRlMTU4YzJlZTE4NDRmNGMzYmI2OWMzM2Y3ODkzY2E0ZDcifQ"
+        },
+        {
+          "resource": "repo://lib/features/groups/providers/groups_provider.dart#L7-L31",
+          "version": "repo-lines-v1:sha256:845c2ea99f83fbd5dec1ca53d47b6ff574130c907f544e1de23933f1f2ae2a66:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBlMmFjNGVmOWM3ZjIxMjljNGQ0NmEzMjM2ZjJlYzVhMDM1ZmQ3ZDE1N2JkODk2MWY3ZGE4ZWFjOWFlNTlmYzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY2MzMwYzlkZjNmMzc4ZTkzODBkNTI2MmNlZDJkZGYyYjc5ZDE5MzZhZDg1OWQzYjAxYjM5ZmJlNGU3YjBmNWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcyYmQ1MGRhMWM3NWJmMjU2ZWM0N2EyODdlOWY2ZGE4M2YyNzc2NzVkOWIyYmU0ZmY5NTQ0Mzk2MWMwMGI2YzkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_0d1d7fa05bdd4213b1bfb372cf42680c",
+      "statement": "Application startup initializes Hive, registers model adapters, opens six boxes, and starts SplitLocalApp inside a ProviderScope.",
+      "evidence": [
+        {
+          "resource": "repo://lib/main.dart#L12-L36",
+          "version": "repo-lines-v1:sha256:ac9e8101c055acf4ceae0e6200db2d1088a1cebef91b36b4bf5a073e72dca530:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM1MmI0OGU3NGIyZjZmODQyYmI5ZDdlOGU3Y2E5MzEyMWQ0YzZkZTdiYjk2MDBmN2I3NDRkMjZmMWE3NGM4OTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNmMzlkMjFmNGY3YjI4YjRjMDAyYjAxMTcxMzc3Y2M2NTgwMDI4OWRlNjdlNmNiNTA3ZDYzZjA3YjUwNDU1ODciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY2MDRmMGQ1ZDQ5Y2VkYWNhZWE2NTBhMzFiYmVjOTg2MGVkNTg1Y2JjMTBmYzgyZjU4OWYwOTBjYWQ0YTEzOGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVhNmQxNTgwYmU0ZmFhMGUwMDRmZTY2MDVkOWY2NDZjNjg5ZmY5YjgwN2UzMmE2YTZlNGExZWRlZTUzNGE2ODcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_4280b38dcf9d4a64961bcb2c8533871a",
+      "statement": "SplitLocalApp selects onboarding or HomeScreen from the initialization provider, and renders loading and error states while initialization resolves.",
+      "evidence": [
+        {
+          "resource": "repo://lib/app.dart#L9-L40",
+          "version": "repo-lines-v1:sha256:98c98f646055a0609e03e274bd91053712ebb19812ac029ac2917e150bc04e0a:eyJzZWxlY3RlZExpbmVDb3VudCI6MzIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFjMDUyYzYxNjBmNjM4MmIyNjhiZjRiMmI0MTJiNDUyYzUzYTQyNmY1NjQxNzgwYTI5YWE1MjA3NTQwZmRlNDciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg0ZTQyMDhjZDZmZmI4YzRhMzU0N2IyZjU0YWRhMTk5NzhjM2YzNjVlNzhmOTUwMmVmNTE0NWNkZDJhYTg1NDMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZjMjRkODYwYTU4Y2VhNTdiMzk2Y2YwNTQ0NzA4NGJiMjZlYzNiNTNkMjc5NTk2NzJmNzNjZDRkMGNkMGFiZmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRmNzM5YTA2YzFjYmIxMjQ0ZTMzNjNkMzhiY2Y5ZmE1MGNlODRmZWQzOTljMjE5M2EzYzdmMDhkNTk5MThiMmEifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-27T06:38:53.572Z"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:ebdcfd59c3c937ad292ce06dacdc0571726dee9078c490176adef9e5dc5757fe",
+  "claims": [
+    {
+      "id": "claim_e486e210d72c49e39290fb1838274500",
+      "statement": "DebtCalculatorService tests cover single- and multi-payer expenses, payment settlement, debt simplification, group spend, paid totals, and user shares.",
+      "evidence": [
+        {
+          "resource": "repo://test/services/debt_calculator_service_test.dart#L8-L245",
+          "version": "repo-lines-v1:sha256:960c84aec635fc6347fe899be00bc42431d885cea303fce2ce782ad92d628b4d:eyJzZWxlY3RlZExpbmVDb3VudCI6MjM4LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI4YzIxNWVmN2RiNGEwYjBhNGU1ZmRmMzkzNWVhNThiNzAyYTRjZGEyOGU5ZTYyMjhhODk2MjMwYTRhM2FkMDM0IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI2MGUwMjZkNDBkYTY1Y2E3N2E3M2U0MTBjYTMyZGI1MDMzOTRlNGUxYWQ5MjNlZDBhNTY3NzNjNjJjMTZhNTIzIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJmYzkzZGQ5YTM2NzYwMWMwYzlkNjBjYTk2YTAxMDA3Zjc2Yzk4ODdiNzJkMGRiODUyYWJjODA0NDMxYmNmMDFlIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJhMGFkZDA0NWQxYzNkYmE0Nzc5MDQ3OWU1MjI5ZjU1MzUyYmNjZWY2OTM1ZDVkZGZlMDA0NzE3Mjg3MzI4YWMyIn0"
+        }
+      ]
+    },
+    {
+      "id": "claim_287da2c36c144e3f855bd28967ed70eb",
+      "statement": "Split-method provider tests cover unequal, percentage, and shares validation, member filtering, and restoration of percentage/share inputs including zero values.",
+      "evidence": [
+        {
+          "resource": "repo://test/features/expenses/providers/split_method_provider_logic_test.dart#L10-L258",
+          "version": "repo-lines-v1:sha256:a70358a01071eb8e4490043e1830221d61f2ec95af8176782bbd9de9a7602802:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQ5LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIyOTM4NWNiODhjZGYyNDg0ZGExZjhjYTRlN2RjNzc5OGQ2MjFiOGM5OTk3N2RhOGU2ZjdjMjM5Mzc4NmYyNGNlIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJiNDliYzlkMzQ5ZWYzZTcwMzRiZGQ1ODk4YzI3OGFlZDE1Njk5NjFmZjBjYWMwZWIyNzBiMjE0MDljYjk5ZGQxIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI4YzdiYzg0MDhkZWIzYWE3ZGRlNTVhOWEzZTUzZjVhM2JjYzVkZGUxZDQyZTcwYzBmYWQyY2Q4OGZjZmVkZTA1IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI0ZmMyMzY5ZTMzYmE1MTJmNjgwOWE3ZTllMjYyOTFkYmVmYjBhNDUzMDVkMjk3MTA2ZDdjOTA0YzQ4ZThmODM1In0"
+        }
+      ]
+    },
+    {
+      "id": "claim_80237c3cce234aa1992a5cf33087ae97",
+      "statement": "Multi-currency tests verify currency-grouped spend and balances, prevent debt simplification from mixing currencies, and cover friend-group default currency and per-currency friend balances.",
+      "evidence": [
+        {
+          "resource": "repo://test/features/multi_currency_test.dart#L9-L229",
+          "version": "repo-lines-v1:sha256:6c4a825d45d53d98fcc69784a3a719de3a6c48b67c12d81377fb10112fab03af:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIxLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJmYzE4Yjg5YTFjMjUwZGU3MWEzMzhmMDE0MmI1YTZjOWRkMTdiNGE3MWMwN2MyNjJhOTRmMGE5MDkyNjI1YmRlIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI4NDU5YzY5NmU4NGM4MzY5Yzk2ZmIwNGVjYTNkNjRlNWE5MjQ1NTI4ZTFmZjM0ZWFlNDA4NjBmMjVhYzM0NTg0IiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiIzN2FlYWE3NmQ5MTA3NTM3NDRjOWJhYjk5OTMzNGE2ZTNkZTFkNzljMzM1MjY5ZWEwYzQ0N2MyZTg4MDdmMGY0IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiIyNzYwYTYxMGE1NjAzY2Y2NDIyNjZlNDk4NzI5MTk3MjAwZDJkZDMwMmM2ZjE1ZGU5MGZkMWNiOWFjNThmMDEzIn0"
+        }
+      ]
+    },
+    {
+      "id": "claim_dd9288e913dc4658b266002fd2eb742d",
+      "statement": "CI runs the Flutter test suite after formatting and analysis.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/ci.yml#L32-L40",
+          "version": "repo-lines-v1:sha256:dbb5928d29475db4c00ad83bc45c84d618a2df76f2a31b4ca0532c6ec36df200:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNmEyMTYxMjA1NjcyNmNiNzcwZDVkMDhjZmI0N2YwODA2NjJjYzJhOTdkMjNjNDc4OTM0NzVlNDEyYWE0YTRhMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTI3M2MwMTUxN2YxOGUzNGI5ZTg2ZTQyN2IwYTc0MDM2ZmZiZDNlNGMzODlhMjM2ZjEzYjU1ZWY0MmFkOGYyZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzJhOWNiYjI2N2RkZWY5NTMwMzVhNzdhOGFhY2NjNTZkNmZkYTBjM2YyZGMyYmZmYmQ5NmUzZTVmNzk1NTgxOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTE1NThlYWNlMTAxODNlYzQzMDMzZjUyOGY4M2RkNGVkZGZjYjJiMjhkMGRkNGYxMDQ2NjBkYzVkMzIxNDMzYSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-27T06:38:53.572Z"
+  }
+}

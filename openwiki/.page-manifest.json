@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "pages": {
+    "/openwiki/architecture/data-models.md": {
+      "pageVersion": "sha256:79a92402f80fcfe70fd0e6c1e0dc16798ec4c3a1fa774343583c26e7a5fe4122",
+      "completedBy": "codex",
+      "completedRunId": "0e1538ee-39a3-475b-a2e5-f66a0262c5d9",
+      "gitHead": "ba559b77a60c527ac941200c713230d98877db99",
+      "sourceFingerprint": "sha256:d557f5f60098da013a1ba77670e89a6e470ea6edd30135c9d9ddb1f7884407a2"
+    },
+    "/openwiki/architecture/overview.md": {
+      "pageVersion": "sha256:20054676f6415a532395ed3f94f1733d051a684ecc193e48982f09e1b724f41b",
+      "completedBy": "codex",
+      "completedRunId": "0e1538ee-39a3-475b-a2e5-f66a0262c5d9",
+      "gitHead": "ba559b77a60c527ac941200c713230d98877db99",
+      "sourceFingerprint": "sha256:d557f5f60098da013a1ba77670e89a6e470ea6edd30135c9d9ddb1f7884407a2"
+    },
+    "/openwiki/integrations/device-sharing.md": {
+      "pageVersion": "sha256:d46ecf1e19fa59e33896b06e027669a8395faca743deaec3d3929534e00249ba",
+      "completedBy": "codex",
+      "completedRunId": "0e1538ee-39a3-475b-a2e5-f66a0262c5d9",
+      "gitHead": "ba559b77a60c527ac941200c713230d98877db99",
+      "sourceFingerprint": "sha256:d557f5f60098da013a1ba77670e89a6e470ea6edd30135c9d9ddb1f7884407a2"
+    },
+    "/openwiki/operations/build-and-test.md": {
+      "pageVersion": "sha256:08fe38f65499550ffe671236eaa8cbeda2209ad29dfde95b268b991ed7204abe",
+      "completedBy": "codex",
+      "completedRunId": "0e1538ee-39a3-475b-a2e5-f66a0262c5d9",
+      "gitHead": "ba559b77a60c527ac941200c713230d98877db99",
+      "sourceFingerprint": "sha256:d557f5f60098da013a1ba77670e89a6e470ea6edd30135c9d9ddb1f7884407a2"
+    },
+    "/openwiki/quickstart.md": {
+      "pageVersion": "sha256:a7ed7e111cd57e67cdad4297970f6683ab2b63488977ef6e86cd5be133accd41",
+      "completedBy": "codex",
+      "completedRunId": "0e1538ee-39a3-475b-a2e5-f66a0262c5d9",
+      "gitHead": "ba559b77a60c527ac941200c713230d98877db99",
+      "sourceFingerprint": "sha256:d557f5f60098da013a1ba77670e89a6e470ea6edd30135c9d9ddb1f7884407a2"
+    },
+    "/openwiki/testing/strategy.md": {
+      "pageVersion": "sha256:ebdcfd59c3c937ad292ce06dacdc0571726dee9078c490176adef9e5dc5757fe",
+      "completedBy": "codex",
+      "completedRunId": "0e1538ee-39a3-475b-a2e5-f66a0262c5d9",
+      "gitHead": "ba559b77a60c527ac941200c713230d98877db99",
+      "sourceFingerprint": "sha256:d557f5f60098da013a1ba77670e89a6e470ea6edd30135c9d9ddb1f7884407a2"
+    },
+    "/openwiki/workflows/backup-restore.md": {
+      "pageVersion": "sha256:36aa4f626bb1396ca5cbd29005fa698b1bd3404c389aa82781611518392b319b",
+      "completedBy": "codex",
+      "completedRunId": "0e1538ee-39a3-475b-a2e5-f66a0262c5d9",
+      "gitHead": "ba559b77a60c527ac941200c713230d98877db99",
+      "sourceFingerprint": "sha256:d557f5f60098da013a1ba77670e89a6e470ea6edd30135c9d9ddb1f7884407a2"
+    },
+    "/openwiki/workflows/balances-and-settlement.md": {
+      "pageVersion": "sha256:7db86ac1a1c66b3c7e7a96e5b411e290829c3c4118d6e9d6fd4b99093578fe6f",
+      "completedBy": "codex",
+      "completedRunId": "0e1538ee-39a3-475b-a2e5-f66a0262c5d9",
+      "gitHead": "ba559b77a60c527ac941200c713230d98877db99",
+      "sourceFingerprint": "sha256:d557f5f60098da013a1ba77670e89a6e470ea6edd30135c9d9ddb1f7884407a2"
+    },
+    "/openwiki/workflows/expense-lifecycle.md": {
+      "pageVersion": "sha256:80e285e7f851a962df5c2f478d3778599139f7a9d83880b65acaead946a89eb4",
+      "completedBy": "codex",
+      "completedRunId": "0e1538ee-39a3-475b-a2e5-f66a0262c5d9",
+      "gitHead": "ba559b77a60c527ac941200c713230d98877db99",
+      "sourceFingerprint": "sha256:d557f5f60098da013a1ba77670e89a6e470ea6edd30135c9d9ddb1f7884407a2"
+    }
+  }
+}

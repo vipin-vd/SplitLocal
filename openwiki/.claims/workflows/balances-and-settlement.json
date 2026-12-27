@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:7db86ac1a1c66b3c7e7a96e5b411e290829c3c4118d6e9d6fd4b99093578fe6f",
+  "claims": [
+    {
+      "id": "claim_47b2c5923c0942908a1110de35d3f753",
+      "statement": "computeNetBalances derives expense balances from payer amounts minus split amounts, while getActualDebts creates pairwise expense debts and payment reductions.",
+      "evidence": [
+        {
+          "resource": "repo://lib/services/debt_calculator_service.dart#L35-L76",
+          "version": "repo-lines-v1:sha256:b3983b42da34d1459ef33b536d85f4477915a92f170b31d7ad45006e20222d09:eyJzZWxlY3RlZExpbmVDb3VudCI6NDIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgzZGM3MDZmYTg3YjkyMjJhMWZkMWRlMjVhNmUwNWI2NDRjYTY0N2FjMTMzMzJlZTY1YjcwMmU5OTcxNmU3ZDIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZiZTU2ZmMxNDZjMzdmMzZjNzhjZWRlYzBmYjkyYjA5MjE5N2I4MTAzNDg2YjVmYjU3MDVmZGJlMmQzNDBlNjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjYwZmQ4YzcwYzFmOWNlNjI4YWM2NjZkZjZmZDFmNGMyZGZhMGMyNmQ0ZTVlMjAyMTY5Njk2MWUzM2FmMDZhNmUifQ"
+        },
+        {
+          "resource": "repo://lib/services/debt_calculator_service.dart#L78-L120",
+          "version": "repo-lines-v1:sha256:0abe9cfaa64f83005e2c564ebf5afa117994f195238ace778c99517309ff7a06:eyJzZWxlY3RlZExpbmVDb3VudCI6NDMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYzOWUyNDExMzk3OWI1MmMzMTJlODEyMjk3NmFkNTI2MGFjN2ZhZjJlMmYyZjkzNGE4NGIxYjc1ODIyNzgzOTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNhNjcwMWFlMmE2MjQ5ODgxMjY5NjJmNTE1M2EyZGZjZTZiNWMxZWU0ZGU5YjJmOTNhNjEzMWEwYjljNWYyMzYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjEwMGZiYTY5NGFlZWNhY2M3MzliOWViNWZiYzcxZDBhNDljNDZkY2QwYzBhZDIzMDRiOWM4MzgxYjQ0YWYyY2MifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_08b5bf1c456440a2a9d1c86cba5cdab8",
+      "statement": "simplifyDebts separates non-zero debtors and creditors, sorts each by magnitude, matches the largest sides, emits the smaller balance, and advances settled sides within a 0.01 tolerance.",
+      "evidence": [
+        {
+          "resource": "repo://lib/services/debt_calculator_service.dart#L122-L193",
+          "version": "repo-lines-v1:sha256:e8d64c77c91132ed125fbab4b71298fe110bd235a64b32c13469e45a8fac1154:eyJzZWxlY3RlZExpbmVDb3VudCI6NzIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNkZDZiNTdlZjE3NzdhYTliYzQ5MjUwNzU5MzRjZDg0M2VkNGEzNGNlNmNiOGQ0MWM0MDRjYWIyMmEzZjVlNTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg4MWZmY2VkZWUxZmNhMzQ3ODE3NjM1MmU4ODRmNmQyOTM4OWYxY2MyZjAwZDU3ZTUxYWYxYmZjMmQ2MjdjMmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI2YTQ0NzI3Nzk1Y2UyOGEyZDlhNTk4YzBlMDA1YjY2NzFhNWMzNjRkMDZlOGVjZDk4MGI5YzZiZWFiNjJkODEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjlmODgyMGFhMmE1ZTBhNzEwZTEwYTQ2NWE2ODRmNmYyOGJkZDQ2ZDkwMDE1ZjgwYTFhM2I4ODBiZTVlNWU2ZjQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_0f03c19c37454078a4262b12848fde3b",
+      "statement": "Currency-aware calculator methods group spend and balances by transaction currency, falling back to a supplied default and then INR.",
+      "evidence": [
+        {
+          "resource": "repo://lib/services/debt_calculator_service.dart#L203-L260",
+          "version": "repo-lines-v1:sha256:c7bb67a6b4f0ca58f59dbe823f82ff2eec607a16acac1d0907e5900e2b80bbb9:eyJzZWxlY3RlZExpbmVDb3VudCI6NTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFmN2QzMDVkNzMyYWEyMmQxYzMzOWIzMWFjNmI5ODRiOWRhZjE1YWRlYmU2M2M1MDhkNDE1NTI5ZGRkYTQ4YzIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRlYmRiMzY1YmMwYjU3OWE3NzI2OGE2YTY3YjYwZTQwYzAwYWYxMDM3ODBlYzFlNzU2MjNhMTRlZGYzN2ZmYWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVlOTJlMzc2NDgxODdmNjkzZWQyZTI2Nzk2MTc4MmQ1NDkyYmIxM2E2ZDIyNzM2YWJhZmRhMTdkYjk4ZmNlYzkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjMyODQ5NGE0NDcwMDIzMTJmNjNkZTI1NGIyMzRkOTY1NzVjN2IyYTU0NTU4YWYxNTU2OTYyNDE1ZjRlNDAzOTcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_f317e66738e84304bbb95faace93fe86",
+      "statement": "The settle-up provider rejects invalid, missing, or identical payer/recipient selections, then creates and persists a payment transaction with payer and recipient maps carrying the settlement amount.",
+      "evidence": [
+        {
+          "resource": "repo://lib/features/expenses/providers/settle_up_provider.dart#L89-L137",
+          "version": "repo-lines-v1:sha256:9b6f9ac92176cd4d078bd2e5ab5f5f81c9293928f3ae1082e397738117ea7dfd:eyJzZWxlY3RlZExpbmVDb3VudCI6NDksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMxMjQ1YWFlNTQ2Yjg3MzU5Zjg3MzNlMDJiNTBkY2JhNmU0MTc0NTQzZTk2ZWY2ZWIxMjBiMjE0ZmViYjQxYzUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFkYjNlN2NkMGMzYTYyMzA0NzY2ODE2MWQxMDRlOTlkODYyMDljYTNlNzc1NGEyNWIxMTlhNDkwNzg3ODA0MjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE4NTU5OTJhN2RjYjA5ODk3MWNmNDU5YWY1MDMxMTUzMjNkOWRlMGFkODFkMjY5ZDA3ODllODExZDk1MDFjNTEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_58e79f1837ff428bbe7b381a5c9a284c",
+      "statement": "Global totals filter transactions to the selected dashboard currency and compute balances relative to the device owner.",
+      "evidence": [
+        {
+          "resource": "repo://lib/shared/providers/net_totals_provider.dart#L10-L50",
+          "version": "repo-lines-v1:sha256:15900058cef46c3fa58a22e3f8ab6037b3dcb9604c69a93be10e05ecee2a3f56:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI0YmQyMjE5ZjQ4OTc0NTgxZTU1MzU1ODYyMGRmZTY1NzMwNDlhNTliNDg5MDNhYjhkNjk4MTBkYjc5YWI4NGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFkZjNjMDQ0MDgwMDFlMTgwODQ1M2Q1ZTY3MzA3MjY0YmRjYzE4N2I2OWI1MTQ2NWQ2ZjQwZWMxZWI4NjE0MjAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNhZDQwODRlZDBmMmNiNTQ2YjBiNzQwYTQ0ZTA2MDk0ZWEzOGMzZDNlMzlkZWRjOTkyMTZmNjdlN2VlZmUwMTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImEwYmU5ZWNmZWJiNjIzMDM1ZDljNDRkNzA1ZTdiOWJjOGU2NDQ2YzEyNTYyOWZhMzA2OGFkYWNlNmIzYTk0NDQifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-27T06:38:53.572Z"
+  }
+}

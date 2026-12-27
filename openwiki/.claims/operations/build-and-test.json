@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:08fe38f65499550ffe671236eaa8cbeda2209ad29dfde95b268b991ed7204abe",
+  "claims": [
+    {
+      "id": "claim_34177024ba754fb4a22034ffdd501b22",
+      "statement": "SplitLocal requires Flutter dependency installation and build_runner generation with delete-conflicting-outputs before running the app.",
+      "evidence": [
+        {
+          "resource": "repo://GETTING_STARTED.md#L38-L51",
+          "version": "repo-lines-v1:sha256:1769482a4a4f24dcedfc362a12fc3529a1d02b8d612862ecab7ea1f69616683e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQxNzE0MDY5MzM4ZmYzNWJmMjNiNDY2M2YyMjM4MmMyNTQ2ZjI5YjQzZjU0ZDkzNmQwMDU1YmEzODdiNzY1YmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ3YzA2YzU2MWQ1YzMyNzM0MzY4NTI2OGE0NmIzMzkxZjM5OThlZWU4OTBkMmJlNTFmMGQyMWNjNGE1M2FlNmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAwMWYyZWMxNzU5M2MxMDU0ZWI0NjM2N2Q4NDUzZWYyNGExNzNjZTk2YjcxMTdkOTFmOWE2OGQ0NGZlZjhiMDEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVjYTk4YjdlZjViZjZjMDc4NDRhOTViMDJmNTNiYzA2ZDMzZWQzZTY2MGYxMGM0OTQ3MWYxNWE3NGE0ZWY4YjYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_11cfeee6fffb405c89d9279c4b037258",
+      "statement": "The project documents flutter test, flutter analyze, formatting, coverage, and Task aliases for local validation.",
+      "evidence": [
+        {
+          "resource": "repo://GETTING_STARTED.md#L75-L120",
+          "version": "repo-lines-v1:sha256:1f052ade06b71e2df7339c46f56ef37259d03f8026834a30e29198955edefe2a:eyJzZWxlY3RlZExpbmVDb3VudCI6NDYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk1ZTg2ZjY4N2VhMWVhMDRiYTk2Y2M4NzlmMmZmOTI5MjgwNDU4NWVmYTU4NmU3NjA3ODYwNzg4NWVjOTMwMjgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ3YzA2YzU2MWQ1YzMyNzM0MzY4NTI2OGE0NmIzMzkxZjM5OThlZWU4OTBkMmJlNTFmMGQyMWNjNGE1M2FlNmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBhMzk5MjI4YjRhNGI4ZWUwMWJhNDEyODA3YmI5ZDFjZTg1NTkwMWI5M2U2ZjRlM2YxMDVjNGQ1N2JjZmU0YWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ3YmM5N2VkODIyOTBhYjQ4MjZjOTAwNzNlODk2NmM2NmVmNjA4Y2YwNDFkYmM0YzU0MWY3ZWJhNTAzYWYzNzYifQ"
+        },
+        {
+          "resource": "repo://TASK_COMMANDS.md#L24-L35",
+          "version": "repo-lines-v1:sha256:d200364ae7754be8b8d335bb4b30bc2e82a1d840037c5842c46f87d266783652:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZlYTBlYmE4MDRiZjZjN2YzN2EwNDRhZmFmN2VkNTBjN2VjNTU5ZWI2MDRiNTM5ZDY4ZDczYmVhNWZlODJiNWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ3YzA2YzU2MWQ1YzMyNzM0MzY4NTI2OGE0NmIzMzkxZjM5OThlZWU4OTBkMmJlNTFmMGQyMWNjNGE1M2FlNmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZkYmE5NzZhYzBmZDMzZWQwZDhlZDg2Nzk4NjAzZDkzM2JhZGFhN2NmNWYwODUyYjQ5NWI1ZTQ2ZDA4MzY3MDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZkNDMxNzc1ZjZiNDg3OGI0NmI1MjE2MGM0MTlkYzVjN2E0NjJmYTljMDM3ZDc3MjgxODBmNWM1NzM4NTkwY2EifQ"
+        },
+        {
+          "resource": "repo://TASK_COMMANDS.md#L77-L95",
+          "version": "repo-lines-v1:sha256:bfa3a4985da900b6b9e4ee1deac3ef34656cf784108e313f5da34e6d5b5579a9:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY0NmI4NzJmN2YwNGIyNTNhMTkxZWIxZGExNWE2MDI0ZjdjZjE5NTNmZDNhYjM4MWU1MjkwYmU0YTYyNDAxNTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcyMjEzNzg0MmQ4NGY3NzAzNTYwNDgxMzFjMjEyYzU0ODk4MGVhZDFmMDA1ZjQwODY5ZjhhNjQ4YmI3MzFmOTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ5Njc2MDA2MjQ5Njk5Yzk0MmVhZDllM2E5YWVkYTM2ZDRhYmMyNWVhZWFmZWI4OWY1MjE1YzQ1MDI1MzBiODMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNjZTYyNDFhNTNhNjM3Njk4NjY2NjYxY2UxZTQ4NDIyNzVhYmVkYWEzNGI2MjdhNThmYTRlYTgxOTllYzc1ZDUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c76c0cc1b1364a58a9b686c8af7c080c",
+      "statement": "CI installs stable Flutter, runs dependency resolution and code generation, checks formatting, analyzes with non-fatal infos, and runs tests on push and pull requests to main/master.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/ci.yml#L3-L40",
+          "version": "repo-lines-v1:sha256:5ff3a0c965c2abf85dd9e564553c34299826d937b3bef1d9c3e32afcfb5161c7:eyJzZWxlY3RlZExpbmVDb3VudCI6MzgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5NmRjNDgxNDlmNWE4M2QxZWQ2ZGJiMzliYmM3ZTJiOTAyYWEzZDM0ZDZiZDVhZTRiMjkxYjY4ZGYwY2E3OWEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkyNzNjMDE1MTdmMThlMzRiOWU4NmU0MjdiMGE3NDAzNmZmYmQzZTRjMzg5YTIzNmYxM2I1NWVmNDJhZDhmMmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjoyLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFiY2I0NDM0MjI1ZDljMjU4Y2UxOTUxM2Y4MTUyYmM4YWQ5Y2MxMTMxNzM3ZjI3NWYwMzAzZThlNDIwNjMzYjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUxNTU4ZWFjZTEwMTgzZWM0MzAzM2Y1MjhmODNkZDRlZGRmY2IyYjI4ZDBkZDRmMTA0NjYwZGM1ZDMyMTQzM2EifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a24e8a6967324659931682235f488a95",
+      "statement": "The analyzer includes flutter_lints, enables const/style rules, and excludes generated files and platform/build directories.",
+      "evidence": [
+        {
+          "resource": "repo://analysis_options.yaml#L1-L25",
+          "version": "repo-lines-v1:sha256:87d35f1f1d693d497505201d1c8f6fe4e0697080c12f153438cdcdbfc56917f9:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMxZTk1MzRjMDVhY2IzNjQzZTcyYTgyYWQzZDkyZDU2ZDJiYTliMGRmMmFkZDAxNGMxOGY3ZTFkNDYyZjI0ZTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUxMzdlODBlOWRhNDU5NTIwZmY2ZjY4MWVjNTg2YTJkMzA5MDJlZTY0M2U0MjRjOTlhMzkwZTI1NGYyZjVjNTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-27T06:38:53.572Z"
+  }
+}

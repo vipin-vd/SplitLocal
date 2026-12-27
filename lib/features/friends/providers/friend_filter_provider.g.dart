@@ -47,13 +47,13 @@ abstract class _$FriendListFilter extends $Notifier<FriendFilter> {
   FriendFilter build();
   @$mustCallSuper
   @override
-  void runBuild() {
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<FriendFilter, FriendFilter>;
     final element = ref.element as $ClassProviderElement<
         AnyNotifier<FriendFilter, FriendFilter>,
         FriendFilter,
         Object?,
         Object?>;
-    element.handleCreate(ref, build);
+    return element.handleCreate(ref, build);
   }
 }

@@ -46,11 +46,11 @@ abstract class _$Users extends $Notifier<List<User>> {
   List<User> build();
   @$mustCallSuper
   @override
-  void runBuild() {
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<List<User>, List<User>>;
     final element = ref.element as $ClassProviderElement<
         AnyNotifier<List<User>, List<User>>, List<User>, Object?, Object?>;
-    element.handleCreate(ref, build);
+    return element.handleCreate(ref, build);
   }
 }
 
@@ -92,4 +92,4 @@ final class DeviceOwnerProvider extends $FunctionalProvider<User?, User?, User?>
   }
 }
 
-String _$deviceOwnerHash() => r'e8f74e850655cb9f246007a9282ca57dbdd0806f';
+String _$deviceOwnerHash() => r'8faefd8809060d884bb095cbee59ee3288edc24b';

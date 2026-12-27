@@ -47,13 +47,13 @@ abstract class _$CreateGroupForm extends $Notifier<CreateGroupFormState> {
   CreateGroupFormState build();
   @$mustCallSuper
   @override
-  void runBuild() {
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<CreateGroupFormState, CreateGroupFormState>;
     final element = ref.element as $ClassProviderElement<
         AnyNotifier<CreateGroupFormState, CreateGroupFormState>,
         CreateGroupFormState,
         Object?,
         Object?>;
-    element.handleCreate(ref, build);
+    return element.handleCreate(ref, build);
   }
 }

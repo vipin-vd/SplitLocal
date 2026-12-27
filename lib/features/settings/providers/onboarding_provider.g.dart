@@ -47,13 +47,13 @@ abstract class _$Onboarding extends $Notifier<OnboardingState> {
   OnboardingState build();
   @$mustCallSuper
   @override
-  void runBuild() {
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<OnboardingState, OnboardingState>;
     final element = ref.element as $ClassProviderElement<
         AnyNotifier<OnboardingState, OnboardingState>,
         OnboardingState,
         Object?,
         Object?>;
-    element.handleCreate(ref, build);
+    return element.handleCreate(ref, build);
   }
 }

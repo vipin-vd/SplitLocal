@@ -26,6 +26,7 @@ class AddExpenseFormState {
   final ExpenseCategory category;
   final Map<String, double> payers;
   final Map<String, double> splits;
+  final Map<String, double> splitInputs;
   final bool isRecurring;
   final String recurringFrequency;
   final String selectedCurrency;
@@ -43,6 +44,7 @@ class AddExpenseFormState {
     required this.category,
     required this.payers,
     required this.splits,
+    required this.splitInputs,
     required this.isRecurring,
     required this.recurringFrequency,
     required this.selectedCurrency,
@@ -61,6 +63,7 @@ class AddExpenseFormState {
     ExpenseCategory? category,
     Map<String, double>? payers,
     Map<String, double>? splits,
+    Map<String, double>? splitInputs,
     bool? isRecurring,
     String? recurringFrequency,
     String? selectedCurrency,
@@ -80,6 +83,7 @@ class AddExpenseFormState {
       category: category ?? this.category,
       payers: payers ?? this.payers,
       splits: splits ?? this.splits,
+      splitInputs: splitInputs ?? this.splitInputs,
       isRecurring: isRecurring ?? this.isRecurring,
       recurringFrequency: recurringFrequency ?? this.recurringFrequency,
       selectedCurrency: selectedCurrency ?? this.selectedCurrency,
@@ -134,6 +138,16 @@ class AddExpenseForm extends _$AddExpenseForm {
       notesController.dispose();
     });
 
+    final initialSplitMode = transaction?.splitMode ?? SplitMode.equal;
+    final initialSplits = Map<String, double>.from(transaction?.splits ?? {});
+    final initialSplitInputs = transaction != null
+        ? deriveSplitInputs(
+            initialSplitMode,
+            initialSplits,
+            transaction.totalAmount,
+          )
+        : <String, double>{};
+
     return AddExpenseFormState(
       initialTransaction: transaction,
       groupId: groupId,
@@ -141,10 +155,11 @@ class AddExpenseForm extends _$AddExpenseForm {
       descriptionController: descriptionController,
       amountController: amountController,
       notesController: notesController,
-      splitMode: transaction?.splitMode ?? SplitMode.equal,
+      splitMode: initialSplitMode,
       category: transaction?.category ?? ExpenseCategory.general,
       payers: payers,
-      splits: Map.from(transaction?.splits ?? {}),
+      splits: initialSplits,
+      splitInputs: initialSplitInputs,
       isRecurring: transaction?.isRecurring ?? false,
       recurringFrequency: transaction?.recurringFrequency ?? 'monthly',
       selectedCurrency: currency,
@@ -207,6 +222,19 @@ class AddExpenseForm extends _$AddExpenseForm {
             newSplits[key] = perPerson;
           }
         }
+      }
+    } else if (state.splitMode == SplitMode.percent &&
+        state.splitInputs.values.any((v) => v > 0)) {
+      for (final entry in state.splitInputs.entries) {
+        newSplits[entry.key] = totalAmount * (entry.value / 100.0);
+      }
+    } else if (state.splitMode == SplitMode.shares &&
+        state.splitInputs.values.any((v) => v > 0)) {
+      final totalShares =
+          state.splitInputs.values.fold(0.0, (sum, shares) => sum + shares);
+      for (final entry in state.splitInputs.entries) {
+        newSplits[entry.key] =
+            totalShares > 0 ? totalAmount * (entry.value / totalShares) : 0.0;
       }
     }
     state = state.copyWith(splits: newSplits);
@@ -356,7 +384,11 @@ class AddExpenseForm extends _$AddExpenseForm {
   }
 
   void setSplitMode(SplitMode mode) {
-    state = state.copyWith(splitMode: mode, clearErrorMessage: true);
+    state = state.copyWith(
+      splitMode: mode,
+      splitInputs: {},
+      clearErrorMessage: true,
+    );
     _calculateSplits();
   }
 
@@ -372,12 +404,69 @@ class AddExpenseForm extends _$AddExpenseForm {
     state = state.copyWith(splits: splits, clearErrorMessage: true);
   }
 
-  void setSplitsAndMode(SplitMode mode, Map<String, double> splits) {
+  void setSplitsAndMode(
+    SplitMode mode,
+    Map<String, double> splits, {
+    Map<String, double>? splitInputs,
+  }) {
     state = state.copyWith(
       splitMode: mode,
       splits: splits,
+      splitInputs: splitInputs ?? {},
       clearErrorMessage: true,
     );
+  }
+
+  static Map<String, double> deriveSplitInputs(
+    SplitMode mode,
+    Map<String, double> splits,
+    double totalAmount,
+  ) {
+    if (splits.isEmpty || totalAmount <= 0) return {};
+
+    switch (mode) {
+      case SplitMode.equal:
+      case SplitMode.unequal:
+        return Map<String, double>.from(splits);
+      case SplitMode.percent:
+        return splits.map((id, amount) {
+          final rawPercent = (amount / totalAmount) * 100.0;
+          final rounded = rawPercent.roundToDouble();
+          return MapEntry(
+            id,
+            (rawPercent - rounded).abs() < 0.05
+                ? rounded
+                : double.parse(rawPercent.toStringAsFixed(2)),
+          );
+        });
+      case SplitMode.shares:
+        final positiveAmounts = splits.values.where((v) => v > 0).toList();
+        if (positiveAmounts.isEmpty) return {};
+        final minPositive = positiveAmounts.reduce((a, b) => a < b ? a : b);
+
+        // Try small integer multipliers (1..10) to recover clean share ratios
+        // such as 1:2, 1:3, or 2:3:5 from saved currency amounts.
+        for (var multiplier = 1; multiplier <= 10; multiplier++) {
+          final allCloseToInt = positiveAmounts.every((amount) {
+            final scaled = (amount / minPositive) * multiplier;
+            return (scaled - scaled.round()).abs() < 0.05;
+          });
+          if (allCloseToInt) {
+            return splits.map((id, amount) {
+              if (amount <= 0) return MapEntry(id, 0.0);
+              return MapEntry(
+                id,
+                ((amount / minPositive) * multiplier).roundToDouble(),
+              );
+            });
+          }
+        }
+
+        return splits.map((id, amount) {
+          if (amount <= 0) return MapEntry(id, 0.0);
+          return MapEntry(id, (amount / minPositive).roundToDouble());
+        });
+    }
   }
 
   void setIsRecurring(bool isRecurring) {

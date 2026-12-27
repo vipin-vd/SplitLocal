@@ -47,10 +47,10 @@ abstract class _$GroupListFilter extends $Notifier<GroupFilter> {
   GroupFilter build();
   @$mustCallSuper
   @override
-  void runBuild() {
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<GroupFilter, GroupFilter>;
     final element = ref.element as $ClassProviderElement<
         AnyNotifier<GroupFilter, GroupFilter>, GroupFilter, Object?, Object?>;
-    element.handleCreate(ref, build);
+    return element.handleCreate(ref, build);
   }
 }

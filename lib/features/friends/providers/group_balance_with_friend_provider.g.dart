@@ -78,7 +78,7 @@ final class GroupBalanceWithFriendProvider
 }
 
 String _$groupBalanceWithFriendHash() =>
-    r'2128b26abf1422290009fd2149e40da46636d931';
+    r'ca179eef7aed68a56298032e9502d05e6a42df45';
 
 final class GroupBalanceWithFriendFamily extends $Family
     with
@@ -190,7 +190,7 @@ final class GroupBalanceWithFriendByCurrencyProvider
 }
 
 String _$groupBalanceWithFriendByCurrencyHash() =>
-    r'74730aa1d7ee9a281483d382119a0a37d2968103';
+    r'bd9b8f6f447ffe658d1a82cbcf44f4fe3562e3cf';
 
 /// Returns friend balance within a specific group, grouped by currency.
 /// Positive values mean friend owes you, negative means you owe them.

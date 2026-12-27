@@ -47,14 +47,14 @@ abstract class _$ExpenseListFilter extends $Notifier<ExpenseFilter> {
   ExpenseFilter build();
   @$mustCallSuper
   @override
-  void runBuild() {
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<ExpenseFilter, ExpenseFilter>;
     final element = ref.element as $ClassProviderElement<
         AnyNotifier<ExpenseFilter, ExpenseFilter>,
         ExpenseFilter,
         Object?,
         Object?>;
-    element.handleCreate(ref, build);
+    return element.handleCreate(ref, build);
   }
 }
 
@@ -120,7 +120,7 @@ final class FilteredExpensesProvider extends $FunctionalProvider<
   }
 }
 
-String _$filteredExpensesHash() => r'8f5a3a85206973d3b955ce155414eae864106998';
+String _$filteredExpensesHash() => r'e0a90f480462268b8e5fbda6ec3d484f9de79525';
 
 final class FilteredExpensesFamily extends $Family
     with $FunctionalFamilyOverride<List<Transaction>, String> {
@@ -204,7 +204,7 @@ final class CategoryTotalsProvider extends $FunctionalProvider<
   }
 }
 
-String _$categoryTotalsHash() => r'07da6f2ef171a5ce2200d78d31638a7eb4d1b871';
+String _$categoryTotalsHash() => r'446538b1f3c69a78964253743f87b2486f6a2a5e';
 
 final class CategoryTotalsFamily extends $Family
     with $FunctionalFamilyOverride<Map<ExpenseCategory, double>, String> {

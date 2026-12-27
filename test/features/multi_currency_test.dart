@@ -185,7 +185,7 @@ void main() {
       // Net balances are mixed: user1 = -450, user2 = +450
       // This creates a single debt: user1 -> user2: 450 (but 450 of WHAT currency?)
 
-      final debts = debtCalculator.simplifyDebts(transactions);
+      debtCalculator.simplifyDebts(transactions);
       // Currently produces incorrect mixed-currency debt
 
       // Expected behavior after fix:

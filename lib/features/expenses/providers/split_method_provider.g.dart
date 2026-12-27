@@ -64,7 +64,7 @@ final class SplitMethodProvider
   }
 }
 
-String _$splitMethodHash() => r'f200c93d83092d031f7c3d053fe29e282fa34029';
+String _$splitMethodHash() => r'f41ae8e8b7929e7b5e9eafccf0ffbd27145c2fa6';
 
 final class SplitMethodFamily extends $Family
     with
@@ -125,14 +125,14 @@ abstract class _$SplitMethod extends $Notifier<SplitMethodState> {
   );
   @$mustCallSuper
   @override
-  void runBuild() {
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<SplitMethodState, SplitMethodState>;
     final element = ref.element as $ClassProviderElement<
         AnyNotifier<SplitMethodState, SplitMethodState>,
         SplitMethodState,
         Object?,
         Object?>;
-    element.handleCreate(
+    return element.handleCreate(
         ref,
         () => build(
               _$args.$1,

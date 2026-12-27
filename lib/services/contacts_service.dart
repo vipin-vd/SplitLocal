@@ -18,14 +18,10 @@ class ContactsService {
       return null;
     }
 
-    // Pick a contact
-    final contactId = await FlutterContacts.native.showPicker();
-    if (contactId == null) {
-      return null;
-    }
-
-    // Get full contact details
-    final fullContact = await FlutterContacts.get(contactId);
+    // Pick a contact with name and phone details
+    final fullContact = await FlutterContacts.native.showPicker(
+      properties: {ContactProperty.name, ContactProperty.phone},
+    );
     if (fullContact == null) {
       return null;
     }

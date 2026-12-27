@@ -53,7 +53,7 @@ final class TotalOwedToUserAcrossGroupsProvider
 }
 
 String _$totalOwedToUserAcrossGroupsHash() =>
-    r'445e7acdb9da2bd35f5b704e70e2a8a24b9b6eff';
+    r'f3e6080b16dceadc97bffac5c46edfb3f05610b6';
 
 /// Total amount the user owes across all non-friend groups (returned positive)
 
@@ -99,7 +99,7 @@ final class TotalUserOwesAcrossGroupsProvider
 }
 
 String _$totalUserOwesAcrossGroupsHash() =>
-    r'8e065bc82563611695663c99bb2cbafe1defc1f3';
+    r'c80e5ad881399a8429e265f5c3ed616e40d0d7ee';
 
 /// Net balance across all non-friend groups
 
@@ -145,4 +145,4 @@ final class NetBalanceAcrossGroupsProvider
 }
 
 String _$netBalanceAcrossGroupsHash() =>
-    r'ba000ecb150d231ab54cf3ab26b8ab030d2731ed';
+    r'fcfe99d5f35855dae00d2472ed2a092e4eeffea0';

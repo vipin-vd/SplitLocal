@@ -146,7 +146,7 @@ Map<String, double> allFriendBalances(Ref ref) {
 }
 
 /// Provides a map of all friend balances grouped by currency
-/// Map<FriendId, Map<CurrencyCode, Balance>>
+/// `Map<FriendId, Map<CurrencyCode, Balance>>`
 @riverpod
 Map<String, Map<String, double>> allFriendBalancesByCurrency(
   Ref ref,
@@ -180,7 +180,7 @@ Map<String, Map<String, double>> allFriendBalancesByCurrency(
       // Group transactions by currency
       final transactionsByCurrency = <String, List<dynamic>>{};
       for (final t in transactions) {
-        final currency = t.currency ?? group.currency ?? 'INR';
+        final currency = t.currency ?? group.currency;
         transactionsByCurrency.putIfAbsent(currency, () => []).add(t);
       }
 

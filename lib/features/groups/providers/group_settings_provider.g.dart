@@ -66,7 +66,7 @@ abstract class _$DeleteGroupDialog extends $Notifier<
   ) build();
   @$mustCallSuper
   @override
-  void runBuild() {
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<
         (
           TextEditingController,
@@ -92,7 +92,7 @@ abstract class _$DeleteGroupDialog extends $Notifier<
         ),
         Object?,
         Object?>;
-    element.handleCreate(ref, build);
+    return element.handleCreate(ref, build);
   }
 }
 
@@ -135,10 +135,10 @@ abstract class _$GroupSettingsScreenLogic extends $Notifier<void> {
   void build();
   @$mustCallSuper
   @override
-  void runBuild() {
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<void, void>;
     final element = ref.element as $ClassProviderElement<
         AnyNotifier<void, void>, void, Object?, Object?>;
-    element.handleCreate(ref, build);
+    return element.handleCreate(ref, build);
   }
 }

@@ -47,14 +47,14 @@ abstract class _$Transactions extends $Notifier<List<Transaction>> {
   List<Transaction> build();
   @$mustCallSuper
   @override
-  void runBuild() {
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<List<Transaction>, List<Transaction>>;
     final element = ref.element as $ClassProviderElement<
         AnyNotifier<List<Transaction>, List<Transaction>>,
         List<Transaction>,
         Object?,
         Object?>;
-    element.handleCreate(ref, build);
+    return element.handleCreate(ref, build);
   }
 }
 
@@ -120,7 +120,7 @@ final class GroupTransactionsProvider extends $FunctionalProvider<
   }
 }
 
-String _$groupTransactionsHash() => r'2f5ad8866df6fbbeac9c46b45945acca33146658';
+String _$groupTransactionsHash() => r'7e019e09777bfe5a768b59203dfa236709862a51';
 
 final class GroupTransactionsFamily extends $Family
     with $FunctionalFamilyOverride<List<Transaction>, String> {
@@ -204,7 +204,7 @@ final class GroupNetBalancesProvider extends $FunctionalProvider<
   }
 }
 
-String _$groupNetBalancesHash() => r'f96edaa3f10c1afa5b95369ac72c8ff52a8369c6';
+String _$groupNetBalancesHash() => r'ef0cd285c85eb0ceb73a949253ef39a12f1c5dae';
 
 final class GroupNetBalancesFamily extends $Family
     with $FunctionalFamilyOverride<Map<String, double>, String> {
@@ -285,7 +285,7 @@ final class GroupTotalSpendProvider
   }
 }
 
-String _$groupTotalSpendHash() => r'fe720d953fa680a17d9e1edda6056afef8ff41e3';
+String _$groupTotalSpendHash() => r'950d2c0c1e8943c5f839f9b551a1daca379debaa';
 
 final class GroupTotalSpendFamily extends $Family
     with $FunctionalFamilyOverride<double, String> {
@@ -371,7 +371,7 @@ final class GroupTotalSpendByCurrencyProvider extends $FunctionalProvider<
 }
 
 String _$groupTotalSpendByCurrencyHash() =>
-    r'a69be2b4026f2a5dbc38aa8ce9966fc74baa7fa7';
+    r'5f190e1e69d24cc49a816391a262f245f1949c0d';
 
 final class GroupTotalSpendByCurrencyFamily extends $Family
     with $FunctionalFamilyOverride<Map<String, double>, String> {
@@ -459,7 +459,7 @@ final class GroupNetBalancesByCurrencyProvider extends $FunctionalProvider<
 }
 
 String _$groupNetBalancesByCurrencyHash() =>
-    r'cca08093ecb0972c4625493ecadf66f06ea12f73';
+    r'42bf95396f4e61d199efd1455cb7b47a4b9cf029';
 
 final class GroupNetBalancesByCurrencyFamily extends $Family
     with $FunctionalFamilyOverride<Map<String, Map<String, double>>, String> {
@@ -544,7 +544,7 @@ final class GroupCategorySpendingProvider extends $FunctionalProvider<
 }
 
 String _$groupCategorySpendingHash() =>
-    r'804abb3b7e37fb491181f6d35e16e4f5264344fb';
+    r'dbc7cccf488020744cd883c70bdc36ec1b65949b';
 
 final class GroupCategorySpendingFamily extends $Family
     with $FunctionalFamilyOverride<Map<ExpenseCategory, double>, String> {
@@ -628,7 +628,7 @@ final class RecurringExpensesProvider extends $FunctionalProvider<
   }
 }
 
-String _$recurringExpensesHash() => r'49b04c65972010aeb68b6ddc1b93e0174a108283';
+String _$recurringExpensesHash() => r'a4d936e7ea7b75dea951b881cd8f9b8918d1b272';
 
 final class RecurringExpensesFamily extends $Family
     with $FunctionalFamilyOverride<List<Transaction>, String> {

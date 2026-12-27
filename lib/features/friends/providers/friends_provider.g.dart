@@ -46,10 +46,10 @@ abstract class _$Friends extends $Notifier<List<User>> {
   List<User> build();
   @$mustCallSuper
   @override
-  void runBuild() {
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<List<User>, List<User>>;
     final element = ref.element as $ClassProviderElement<
         AnyNotifier<List<User>, List<User>>, List<User>, Object?, Object?>;
-    element.handleCreate(ref, build);
+    return element.handleCreate(ref, build);
   }
 }

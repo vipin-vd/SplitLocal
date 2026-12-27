@@ -13,28 +13,79 @@ class TransactionAdapter extends TypeAdapter<Transaction> {
   @override
   Transaction read(BinaryReader reader) {
     final numOfFields = reader.readByte();
-    final fields = <int, dynamic>{
-      for (int i = 0; i < numOfFields; i++) reader.readByte(): reader.read(),
-    };
+    dynamic field0,
+        field1,
+        field2,
+        field3,
+        field4,
+        field5,
+        field6,
+        field7,
+        field8,
+        field9,
+        field10,
+        field11,
+        field12,
+        field13,
+        field14,
+        field15;
+    for (var i = 0; i < numOfFields; i++) {
+      switch (reader.readByte()) {
+        case 0:
+          field0 = reader.read();
+        case 1:
+          field1 = reader.read();
+        case 2:
+          field2 = reader.read();
+        case 3:
+          field3 = reader.read();
+        case 4:
+          field4 = reader.read();
+        case 5:
+          field5 = reader.read();
+        case 6:
+          field6 = reader.read();
+        case 7:
+          field7 = reader.read();
+        case 8:
+          field8 = reader.read();
+        case 9:
+          field9 = reader.read();
+        case 10:
+          field10 = reader.read();
+        case 11:
+          field11 = reader.read();
+        case 12:
+          field12 = reader.read();
+        case 13:
+          field13 = reader.read();
+        case 14:
+          field14 = reader.read();
+        case 15:
+          field15 = reader.read();
+        default:
+          reader.read();
+      }
+    }
     return Transaction(
-      id: fields[0] as String,
-      groupId: fields[1] as String,
-      type: fields[2] as TransactionType,
-      description: fields[3] as String,
-      totalAmount: (fields[4] as num).toDouble(),
-      payers: (fields[5] as Map).cast<String, double>(),
-      splits: (fields[6] as Map).cast<String, double>(),
-      splitMode: fields[7] as SplitMode,
-      timestamp: fields[8] as DateTime,
-      notes: fields[9] as String?,
-      createdBy: fields[10] as String,
-      category: fields[11] == null
+      id: field0 as String,
+      groupId: field1 as String,
+      type: field2 as TransactionType,
+      description: field3 as String,
+      totalAmount: (field4 as num).toDouble(),
+      payers: (field5 as Map).cast<String, double>(),
+      splits: (field6 as Map).cast<String, double>(),
+      splitMode: field7 as SplitMode,
+      timestamp: field8 as DateTime,
+      notes: field9 as String?,
+      createdBy: field10 as String,
+      category: field11 == null
           ? ExpenseCategory.general
-          : fields[11] as ExpenseCategory,
-      receiptPath: fields[12] as String?,
-      isRecurring: fields[13] == null ? false : fields[13] as bool,
-      recurringFrequency: fields[14] as String?,
-      currency: fields[15] as String?,
+          : field11 as ExpenseCategory,
+      receiptPath: field12 as String?,
+      isRecurring: field13 == null ? false : field13 as bool,
+      recurringFrequency: field14 as String?,
+      currency: field15 as String?,
     );
   }
 

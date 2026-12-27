@@ -1,6 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:splitlocal/features/expenses/models/split_mode.dart';
+import 'package:splitlocal/features/expenses/providers/add_expense_form_provider.dart';
 import 'package:splitlocal/features/expenses/providers/split_method_provider.dart';
 import 'package:splitlocal/features/groups/models/user.dart';
 
@@ -159,6 +160,108 @@ void main() {
 
       // Check that ghost key is NOT in splits
       expect(state.splits.containsKey('ghost_user'), false);
+    });
+
+    test('Percentage round-trip preserves raw percentages on reopen', () {
+      const expenseTotal = 1000.0;
+      final container = ProviderContainer();
+      addTearDown(container.dispose);
+
+      final firstProvider = splitMethodProvider(
+        members,
+        SplitMode.percent,
+        {'1': 0.0, '2': 0.0, '3': 0.0},
+        expenseTotal,
+      );
+      final firstNotifier = container.read(firstProvider.notifier);
+      firstNotifier.updateSplit('1', '25');
+      firstNotifier.updateSplit('2', '50');
+      firstNotifier.updateSplit('3', '25');
+
+      final saved = firstNotifier.onSave();
+      expect(saved, isNotNull);
+      expect(saved!['splits'], {'1': 250.0, '2': 500.0, '3': 250.0});
+      expect(saved['splitInputs'], {'1': 25.0, '2': 50.0, '3': 25.0});
+
+      final reopenProvider = splitMethodProvider(
+        members,
+        saved['mode'] as SplitMode,
+        Map<String, double>.from(saved['splitInputs'] as Map<String, double>),
+        expenseTotal,
+      );
+      final reopened = container.read(reopenProvider);
+      expect(reopened.splits, {'1': 25.0, '2': 50.0, '3': 25.0});
+      expect(reopened.controllers['1']?.text, '25');
+      expect(reopened.controllers['2']?.text, '50');
+      expect(reopened.controllers['3']?.text, '25');
+      expect(reopened.calculatedAmounts, {'1': 250.0, '2': 500.0, '3': 250.0});
+    });
+
+    test('Shares round-trip preserves raw shares including zero on reopen', () {
+      const expenseTotal = 300.0;
+      final container = ProviderContainer();
+      addTearDown(container.dispose);
+
+      final firstProvider = splitMethodProvider(
+        members,
+        SplitMode.shares,
+        {'1': 0.0, '2': 0.0, '3': 0.0},
+        expenseTotal,
+      );
+      final firstState = container.read(firstProvider);
+      // All zeros on initial open default to 1 share each
+      expect(firstState.splits, {'1': 1.0, '2': 1.0, '3': 1.0});
+
+      final firstNotifier = container.read(firstProvider.notifier);
+      firstNotifier.updateSplit('1', '2');
+      firstNotifier.updateSplit('2', '1');
+      firstNotifier.updateSplit('3', '0');
+
+      final saved = firstNotifier.onSave();
+      expect(saved, isNotNull);
+      expect(saved!['splits'], {'1': 200.0, '2': 100.0, '3': 0.0});
+      expect(saved['splitInputs'], {'1': 2.0, '2': 1.0, '3': 0.0});
+
+      final reopenProvider = splitMethodProvider(
+        members,
+        saved['mode'] as SplitMode,
+        Map<String, double>.from(saved['splitInputs'] as Map<String, double>),
+        expenseTotal,
+      );
+      final reopened = container.read(reopenProvider);
+      expect(reopened.splits, {'1': 2.0, '2': 1.0, '3': 0.0});
+      expect(reopened.controllers['1']?.text, '2');
+      expect(reopened.controllers['2']?.text, '1');
+      expect(reopened.controllers['3']?.text, '0');
+      expect(reopened.calculatedAmounts, {'1': 200.0, '2': 100.0, '3': 0.0});
+    });
+
+    test('deriveSplitInputs recovers percent and share ratios for saved items',
+        () {
+      expect(
+        AddExpenseForm.deriveSplitInputs(
+          SplitMode.percent,
+          {'1': 300.0, '2': 700.0},
+          1000.0,
+        ),
+        {'1': 30.0, '2': 70.0},
+      );
+      expect(
+        AddExpenseForm.deriveSplitInputs(
+          SplitMode.shares,
+          {'1': 200.0, '2': 300.0, '3': 500.0},
+          1000.0,
+        ),
+        {'1': 2.0, '2': 3.0, '3': 5.0},
+      );
+      expect(
+        AddExpenseForm.deriveSplitInputs(
+          SplitMode.shares,
+          {'1': 200.0, '2': 100.0, '3': 0.0},
+          300.0,
+        ),
+        {'1': 2.0, '2': 1.0, '3': 0.0},
+      );
     });
   });
 }

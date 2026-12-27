@@ -67,7 +67,7 @@ final class UserTotalPaidProvider
   }
 }
 
-String _$userTotalPaidHash() => r'eda998898daf4f70c67f453448609c36919ab1e7';
+String _$userTotalPaidHash() => r'16bffe9f02325fb50dc8518c6724bef5c5b5068f';
 
 final class UserTotalPaidFamily extends $Family
     with $FunctionalFamilyOverride<double, String> {
@@ -148,7 +148,7 @@ final class UserTotalShareProvider
   }
 }
 
-String _$userTotalShareHash() => r'09e89f2630544a8817b7c2c92926aa1c440f9a0e';
+String _$userTotalShareHash() => r'97f05498d370559b77f9f46a47070f203843937e';
 
 final class UserTotalShareFamily extends $Family
     with $FunctionalFamilyOverride<double, String> {

@@ -46,11 +46,11 @@ abstract class _$Groups extends $Notifier<List<Group>> {
   List<Group> build();
   @$mustCallSuper
   @override
-  void runBuild() {
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<List<Group>, List<Group>>;
     final element = ref.element as $ClassProviderElement<
         AnyNotifier<List<Group>, List<Group>>, List<Group>, Object?, Object?>;
-    element.handleCreate(ref, build);
+    return element.handleCreate(ref, build);
   }
 }
 
@@ -112,7 +112,7 @@ final class SelectedGroupProvider
   }
 }
 
-String _$selectedGroupHash() => r'6bb80a5317b8580332501a3b4172da733386012d';
+String _$selectedGroupHash() => r'80da61793a66229a8088d00bdfefd4e8abeb0462';
 
 final class SelectedGroupFamily extends $Family
     with $FunctionalFamilyOverride<Group?, String> {
